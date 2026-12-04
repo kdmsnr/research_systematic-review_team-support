@@ -454,15 +454,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — First-year engineering design course: First-year cornerstone engineering design course at a northeastern university. Note: The paper reports this feature for the specified course and cohorts.
+- Report — First-year engineering design course: First-year cornerstone engineering design course at a northeastern university.
 
 **Participants:**
 
-- Report — First-year engineering design course: The intervention cohort included 148 students in 38 teams; a prior course cohort included 263 students in 69 teams. Note: The paper reports this feature for the specified course and cohorts.
+- Report — First-year engineering design course: The intervention cohort included 148 students in 38 teams; a prior course cohort included 263 students in 69 teams.
 
 **Support:**
 
-- Report — First-year engineering design course: Instructor-led reflection and staged videos introduced team psychological safety and four role assignments. Note: The paper reports this feature for the specified course and cohorts.
+- Report — First-year engineering design course: Instructor-led reflection and staged videos introduced team psychological safety and four role assignments.
 
 ### 26. Conyers, Hayley; Sakuma, Yoshiko; Jannaway, Tracey; Cowan, Alex; Tucker, Joseph D.; Kpokiri, Eneyi Edith; Wu, Dan (2025). Co-creating inclusive sexual health services for middle-aged and older adults, including disabled people, in England: an innovative participatory approach within the field of sexual health. *Sexual Health*. https://doi.org/10.1071/sh25022
 
@@ -740,15 +740,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: Three co-design teams worked in public libraries in the United States. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Three co-design teams worked in public libraries in the United States.
 
 **Participants:**
 
-- Report — Whole reported project: The project involved librarians and teens, with researchers also contributing reflections. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The project involved librarians and teens, with researchers also contributing reflections.
 
 **Support:**
 
-- Report — Whole reported project: A customized card deck supported discussion and programming on teen mental health in the libraries. Note: The cited passage directly supports this description.
+- Report — Whole reported project: A customized card deck supported discussion and programming on teen mental health in the libraries.
 
 ### 43. Connor T. Dodd; Marc T. P. Adam; Samantha J. Stewart; Janelle L. Windus; Megan E. Rollo (2024). Design of a Semi-Automated System for Dietary Assessment of Image-Voice Food Records. *IEEE Access*. https://doi.org/10.1109/access.2024.3505199
 
@@ -774,15 +774,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: An exploratory study of UK design agencies working in and for the public sector. Note: The cited passage directly supports this description.
+- Report — Whole reported project: An exploratory study of UK design agencies working in and for the public sector.
 
 **Participants:**
 
-- Report — Whole reported project: The study reports interviews with designers working at seven agencies. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The study reports interviews with designers working at seven agencies.
 
 **Support:**
 
-- Case — NHS Experience-Based Design exemplar: In one NHS service-improvement project, a patient and staff video was used in a co-design workshop to identify improvements. Note: The cited passage directly supports this description.
+- Case — NHS Experience-Based Design exemplar: In one NHS service-improvement project, a patient and staff video was used in a co-design workshop to identify improvements.
 
 ### 45. Kathryn Hymes; Jessica Hammer; Hakan Seyalioglu; Carol Dow-Richards; Deidra Brown; Trish Hambridge; Jill Ventrice; Meguey Baker; Yeonsoo Julian Kim; Tim Hutchings; William S. Evans (2021). Designing Game-Based Rehabilitation Experiences for People with Aphasia. *Proceedings of the ACM on Human-Computer Interaction*. https://doi.org/10.1145/3474697
 
@@ -790,15 +790,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: Remote co-design of games for people with aphasia. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Remote co-design of games for people with aphasia.
 
 **Participants:**
 
-- Report — Whole reported project: The co-design group brought together people with aphasia, speech-language pathologists, game designers and the director of an aphasia nonprofit. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The co-design group brought together people with aphasia, speech-language pathologists, game designers and the director of an aphasia nonprofit.
 
 **Support:**
 
-- Report — Whole reported project: Workshop communication support included slowed speech and writing. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Workshop communication support included slowed speech and writing.
 
 ### 46. Hill, Jordan R; Ganci, Aaron; Campbell, Noll L; Pickett, Andrew C; Chui, Michelle A; Abebe, Ephrem; Holden, Richard J (2026). Developing mHealth IT for Older Adult Medication Safety: Remote Participatory Co-Design Using the RAPID Method. *JMIR Human Factors*. https://doi.org/10.2196/82366
 
@@ -806,15 +806,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: Remote participatory design concerning medication safety with participants recruited from a US pharmacy chain. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Remote participatory design concerning medication safety with participants recruited from a US pharmacy chain.
 
 **Participants:**
 
-- Report — Whole reported project: Two groups each included five participants: older adult pharmacy patients and pharmacy staff. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Two groups each included five participants: older adult pharmacy patients and pharmacy staff.
 
 **Support:**
 
-- Report — Whole reported project: Each session was supported by three to four research-team members, including a lead facilitator. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Each session was supported by three to four research-team members, including a lead facilitator.
 
 ### 47. Mursyidhan Ariefbillah A.M.; Royana Afwani; Ramaditia Dwiyansaputra; Akhmad Saufi (2024). Development of Android Based Halal Tourism Application For Travelers Using Scrum Method. *Journal of Information System Research (JOSH)*. https://doi.org/10.47065/josh.v5i4.5588
 
@@ -854,15 +854,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: Virtual clinician co-design workshops developed interventions to improve test-result management. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Virtual clinician co-design workshops developed interventions to improve test-result management.
 
 **Participants:**
 
-- Report — Whole reported project: Twenty-eight clinicians attended the workshop. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Twenty-eight clinicians attended the workshop.
 
 **Support:**
 
-- Report — Whole reported project: Breakout sessions had experienced facilitators, with another facilitator recording, taking notes and monitoring chat. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Breakout sessions had experienced facilitators, with another facilitator recording, taking notes and monitoring chat.
 
 ### 50. Dr. Warda Gul; Prof. Dr. Mohyuddin Tahir Mahmood; Mishal Hasnain Naqvi (2026). Emotional Resilience and Team Performance in Hybrid Agile Fintech Startups in Punjab, Pakistan. *Social science review archives.*. https://doi.org/10.70670/sra.v4i1.2329
 
@@ -872,15 +872,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: Hybrid Agile fintech startups in Punjab, Pakistan. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Hybrid Agile fintech startups in Punjab, Pakistan.
 
 **Participants:**
 
-- Report — Whole reported project: The interview sample comprised 27 participants. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The interview sample comprised 27 participants.
 
 **Support:**
 
-- Report — Whole reported project: Leaders used traffic-light polls during stand-ups, with members indicating their state using coloured emojis. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Leaders used traffic-light polls during stand-ups, with members indicating their state using coloured emojis.
 
 ### 51. Fay O'Donoghue; Máire T O'Donnell; Tomás P. Griffin; Eileen Fahy; Elaine Newell; Ann‐Marie Creaven (2025). Enablers and Barriers to an Experience‐Based Co‐Design Process to Develop Service Improvements in Enhanced Community Care in Ireland: A Qualitative Study. *Health Expectations*. https://doi.org/10.1111/hex.70206
 
@@ -890,15 +890,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: The study was situated in Ireland’s Enhanced Community Care programme. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The study was situated in Ireland’s Enhanced Community Care programme.
 
 **Participants:**
 
-- Report — Whole reported project: Seventeen service users and staff took part at two sites. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Seventeen service users and staff took part at two sites.
 
 **Support:**
 
-- Report — Whole reported project: A document helped service users prepare accounts of their care experiences before the first session. Note: The cited passage directly supports this description.
+- Report — Whole reported project: A document helped service users prepare accounts of their care experiences before the first session.
 
 ### 52. Bowen, Simon; Sustar, Helena; Wolstenholme, Daniel; Dearden, Andy (2013). Engaging teenagers productively in service design. *International Journal of Child-Computer Interaction*. https://doi.org/10.1016/j.ijcci.2014.02.001
 
@@ -906,15 +906,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: Family support groups in South Yorkshire, UK participated in a diabetes service-design project. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Family support groups in South Yorkshire, UK participated in a diabetes service-design project.
 
 **Participants:**
 
-- Report — Whole reported project: Ten young people with diabetes participated in the project. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Ten young people with diabetes participated in the project.
 
 **Support:**
 
-- Report — Whole reported project: Three designers acted as facilitators in a series of workshops. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Three designers acted as facilitators in a series of workshops.
 
 ### 53. Roisin Donnelly; Terry Maguire (2020). Establishing and sustaining national partnerships in professional development and the recognition of open courses in teaching and learning through digital badges. *Australasian Journal of Educational Technology*. https://doi.org/10.14742/ajet.5892
 
@@ -924,15 +924,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: An Irish higher-education initiative developed badged professional-development courses. Note: The cited passage directly supports this description.
+- Report — Whole reported project: An Irish higher-education initiative developed badged professional-development courses.
 
 **Participants:**
 
-- Report — Whole reported project: The course-development partnership included lead developers of professional-development courses. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The course-development partnership included lead developers of professional-development courses.
 
 **Support:**
 
-- Report — Whole reported project: The National Forum supported course developers through workshops and an online collaborative space. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The National Forum supported course developers through workshops and an online collaborative space.
 
 ### 54. Wakeling, Simon; Garner, Jane; Hider, Philip; Godfrey, Annie; Jamali, Hamid R. (2026). Evaluating the Effectiveness of a Public Library Codesign Workshop Process. *Journal of the Australian Library and Information Association*. https://doi.org/10.1080/24750158.2025.2540229
 
@@ -943,7 +943,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 **Setting:**
 
 - Case — Library One codesign workshops: The workshops were held onsite at participating libraries.
-- Report — Whole report: Two public library spaces were co-designed in two series of three workshops. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: Two public library spaces were co-designed in two series of three workshops.
 
 **Participants:**
 
@@ -963,12 +963,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 **Setting:**
 
 - Case — Four telecare research and development projects: The study ran alongside four research and development projects.
-- Report — Whole report: The study examined four research and development projects developing telecare products and services. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: The study examined four research and development projects developing telecare products and services.
 
 **Participants:**
 
 - Case — Four telecare research and development projects: Twenty-five core members were identified across the four projects.
-- Report — Whole report: Twenty-five core members across the projects included end users, engineers, managers and researchers. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: Twenty-five core members across the projects included end users, engineers, managers and researchers.
 
 **Support:**
 
@@ -986,7 +986,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 **Participants:**
 
 - Case — Inclusive Involvement Movement project: The IIM project group had seven members from Shaping Our Lives and one staff member.
-- Report — Whole report: The project involved an IIM co-design group and a study group of academic researchers and Shaping Our Lives representatives. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: The project involved an IIM co-design group and a study group of academic researchers and Shaping Our Lives representatives.
 
 **Support:**
 
@@ -1017,12 +1017,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 **Setting:**
 
 - Case — ALERT hospital co-design project: ALERT was launched in maternity units in four countries.
-- Report — Whole report: ALERT was implemented in maternity units of 16 hospitals across Benin, Malawi, Tanzania and Uganda. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: ALERT was implemented in maternity units of 16 hospitals across Benin, Malawi, Tanzania and Uganda.
 
 **Participants:**
 
 - Case — ALERT hospital co-design project: Workshops involved maternity care providers, and birthing parents with companions.
-- Report — Whole report: The qualitative study interviewed ten co-design facilitators working in the four countries. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: The qualitative study interviewed ten co-design facilitators working in the four countries.
 
 **Support:**
 
@@ -1037,12 +1037,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 **Setting:**
 
 - Case — SNR project technical-solution meeting: A technical solution for the SNR project was discussed at a meeting.
-- Report — Whole report: The study examined eight new hospital projects in Norway. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: The study examined eight new hospital projects in Norway.
 
 **Participants:**
 
 - Case — SNR project technical-solution meeting: Operations and maintenance staff from four hospitals attended a meeting.
-- Report — Whole report: The author conducted 22 interviews, using guides for facilities management employees, clinical employees and project leaders. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: The author conducted 22 interviews, using guides for facilities management employees, clinical employees and project leaders.
 
 **Support:**
 
@@ -1057,12 +1057,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 **Setting:**
 
 - Case — Plato teacher design team: The team worked on the foreign language curriculum.
-- Report — Whole report: The study examined two teacher design teams developing language tasks during a CEFR project. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: The study examined two teacher design teams developing language tasks during a CEFR project.
 
 **Participants:**
 
 - Case — Plato teacher design team: Five foreign language teachers formed the team.
-- Report — Whole report: Plato’s team comprised five foreign-language teachers and Thales involved all 16; at Plato four began and a fifth joined later. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: Plato’s team comprised five foreign-language teachers and Thales involved all 16; at Plato four began and a fifth joined later.
 
 **Support:**
 
@@ -1077,12 +1077,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 **Setting:**
 
 - Case — Team described by interviewee 18: The specific project associated with the retrospective Scrum Master example is not established; the current project listed for interviewee 18 cannot be assumed to be that example.
-- Report — Whole report: The study examined agile teams in three organisations: two German and one multinational European firm. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: The study examined agile teams in three organisations: two German and one multinational European firm.
 
 **Participants:**
 
 - Case — Team described by interviewee 18: The account concerns a team and its Scrum Master.
-- Report — Whole report: Forty-four interviews involved team members and leaders from teams at the three organisations. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: Forty-four interviews involved team members and leaders from teams at the three organisations.
 
 **Support:**
 
@@ -1113,12 +1113,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 **Setting:**
 
 - Case — ReshapeWaste design field experiments: The project conducted design field experiments using manufacturing waste.
-- Report — Whole report: Nineteen design field experiments examined waste reuse and product proposals across manufacturing sectors. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: Nineteen design field experiments examined waste reuse and product proposals across manufacturing sectors.
 
 **Participants:**
 
 - Case — ReshapeWaste design field experiments: Manufacturing companies and industrial designers were paired for collaborations.
-- Report — Whole report: Interviewees included lead designers and contact persons at manufacturing companies. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: Interviewees included lead designers and contact persons at manufacturing companies.
 
 **Support:**
 
@@ -1134,12 +1134,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 **Setting:**
 
 - Case — OKE_A software team: OKE_A implemented a business-to-business platform for outsourcing and hiring.
-- Report — Whole report: The action research was a collaboration with three software development companies. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: The action research was a collaboration with three software development companies.
 
 **Participants:**
 
 - Case — OKE_A software team: The team included two junior programmers, a tester and a lead programmer.
-- Report — Whole report: Two Scrum teams participated from each of the three companies. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: Two Scrum teams participated from each of the three companies.
 
 **Support:**
 
@@ -1278,7 +1278,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 **Participants:**
 
 - Case — Focal co-design team: The team consisted of a researcher and seven in-service science teachers.
-- Report — Whole report: The professional development programme involved 27 teachers in five groups; the reported focal team comprised seven teachers and one researcher. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Report — Whole report: The professional development programme involved 27 teachers in five groups; the reported focal team comprised seven teachers and one researcher.
 
 **Support:**
 
@@ -1292,15 +1292,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: A week-long workshop engaged seventh-grade students in designing non-digital science games. Note: The cited passage directly supports this description.
+- Report — Whole reported project: A week-long workshop engaged seventh-grade students in designing non-digital science games.
 
 **Participants:**
 
-- Report — Whole reported project: The workshop involved seventh-grade students working collaboratively. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The workshop involved seventh-grade students working collaboratively.
 
 **Support:**
 
-- Case — First workshop iteration: In the first iteration, facilitators guided student teams through brainstorming, prototyping, playtesting, and refinement. Note: The cited passage directly supports this description.
+- Case — First workshop iteration: In the first iteration, facilitators guided student teams through brainstorming, prototyping, playtesting, and refinement.
 
 ### 74. Irene J.M. Muller-Schoof; Marjolein E. A. Verbiest; Miranda Snoeren; Katrien G. Luijkx (2023). Lessons Learned From Co-Designing Educational Programs for Student and Practicing Healthcare Professionals in Nursing Homes: A Participatory Qualitative Study. *Journal of Participatory Research Methods*. https://doi.org/10.35844/001c.57529
 
@@ -1310,15 +1310,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: Two teams co-designed educational programs concerning evidence-based instruments for nursing-home healthcare professionals. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Two teams co-designed educational programs concerning evidence-based instruments for nursing-home healthcare professionals.
 
 **Participants:**
 
-- Report — Whole reported project: Eleven members joined the two co-design teams; one researcher belonged to both. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Eleven members joined the two co-design teams; one researcher belonged to both.
 
 **Support:**
 
-- Report — Whole reported project: The facilitator scheduled monthly meetings and prepared minutes. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The facilitator scheduled monthly meetings and prepared minutes.
 
 ### 75. Paretti, Marie; Layton, Richard; Laguette, Stephen; Speegle, Greg (2011). Managing and Mentoring Capstone Design Teams: Considerations and Practices for Faculty. *International journal of engineering education*. [DOI not recorded]
 
@@ -1328,15 +1328,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: A panel at the 2010 Capstone Design Conference discussed how student design teams were managed. Note: The cited passage directly supports this description.
+- Report — Whole reported project: A panel at the 2010 Capstone Design Conference discussed how student design teams were managed.
 
 **Participants:**
 
-- Report — Whole reported project: Panelists and session participants discussed managing and mentoring student teams. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Panelists and session participants discussed managing and mentoring student teams.
 
 **Support:**
 
-- Case — Faculty accounts of team formation: Some faculty reported allowing students to select their own teams, sometimes subject to requirements for a mix of skills and roles. Note: The cited passage directly supports this description.
+- Case — Faculty accounts of team formation: Some faculty reported allowing students to select their own teams, sometimes subject to requirements for a mix of skills and roles.
 
 ### 76. Goffin, Keith; Koners, Ursula; Baxter, David; Van Der Hoven, Chris (2010). Managing Lessons Learned and Tacit Knowledge in New Product Development. *Research-Technology Management*. https://doi.org/10.1080/08956308.2010.11657639
 
@@ -1346,15 +1346,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: The research examined five German companies. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The research examined five German companies.
 
 **Participants:**
 
-- Report — Whole reported project: The researchers interviewed experienced new-product-development personnel. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The researchers interviewed experienced new-product-development personnel.
 
 **Support:**
 
-- Case — AppliancesCo: At AppliancesCo, senior managers encouraged reflection and attended post-project reviews. Note: The cited passage directly supports this description.
+- Case — AppliancesCo: At AppliancesCo, senior managers encouraged reflection and attended post-project reviews.
 
 ### 77. Kadenic, Maja Due; Koumaditis, Konstantinos; Junker-Jensen, Louis (2023). Mastering scrum with a focus on team maturity and key components of scrum. *Information and Software Technology*. https://doi.org/10.1016/j.infsof.2022.107079
 
@@ -1364,15 +1364,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: The surveyed Scrum teams were mainly located in Denmark. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The surveyed Scrum teams were mainly located in Denmark.
 
 **Participants:**
 
-- Report — Whole reported project: The analysis included 182 fully responding Scrum team members. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The analysis included 182 fully responding Scrum team members.
 
 **Support:**
 
-- Report — Whole reported project: Most respondents had received Scrum training through formats including company workshops and courses. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Most respondents had received Scrum training through formats including company workshops and courses.
 
 ### 78. Anne Honey; Gemma Smart; Helen Glover; Naseem Ahmadpour; Yidan Cao; Justin Scanlan; Andrew Povolny; Asha Zappa; Grenville Rose; Lorraine Smith; Mark Orr; Fadzi Marasha; Nicola Hancock (2026). Maximising the ‘co’ in co-design through facilitator actions: co-designers’ perspectives on what makes their participation in co-design meaningful. *BMC Health Services Research*. https://doi.org/10.1186/s12913-026-15335-y
 
@@ -1382,15 +1382,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: The project used co-design labs to develop a mental-health recovery app. Note: The cited passage directly supports this description.
+- Report — Whole reported project: The project used co-design labs to develop a mental-health recovery app.
 
 **Participants:**
 
-- Report — Whole reported project: Nineteen co-designers participated in iterative co-design labs. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Nineteen co-designers participated in iterative co-design labs.
 
 **Support:**
 
-- Report — Whole reported project: After an initial information gap was identified, project information was provided at the start of the second lab. Note: The cited passage directly supports this description.
+- Report — Whole reported project: After an initial information gap was identified, project information was provided at the start of the second lab.
 
 ### 79. Aurelia Engelsberger; Jillian Cavanagh; Timothy Bartram; Beni Halvorsen (2023). Maximizing team development for open innovation in digital product development: the role of collaborative HRM and relational leadership. *Personnel Review*. https://doi.org/10.1108/pr-09-2022-0657
 
@@ -1398,15 +1398,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: A cross-functional team worked on digital product development at a large fashion house in Germany. Note: The cited passage directly supports this description.
+- Report — Whole reported project: A cross-functional team worked on digital product development at a large fashion house in Germany.
 
 **Participants:**
 
-- Report — Whole reported project: Ten interviews involved project-team members, and six involved external knowledge-exchange partners. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Ten interviews involved project-team members, and six involved external knowledge-exchange partners.
 
 **Support:**
 
-- Report — Whole reported project: An external knowledge-exchange partner described training people at the organization to use the partner’s software. Note: The cited passage directly supports this description.
+- Report — Whole reported project: An external knowledge-exchange partner described training people at the organization to use the partner’s software.
 
 ### 80. Alicia Fernandez-Fernandez; Walter Lee Murfee; Jeffrey A. LaMack; Teresa A. Murray (2023). Mentoring for INnovative Design Solutions (MINDS): Key Design Considerations and Collaborative Teamwork across Universities for Clinical Translation. *Biomedical Engineering Education*. https://doi.org/10.1007/s43683-022-00090-3
 
@@ -1434,15 +1434,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: A TAVI program was redesigned at Vancouver General Hospital in British Columbia, Canada. Note: The cited passage directly supports this description.
+- Report — Whole reported project: A TAVI program was redesigned at Vancouver General Hospital in British Columbia, Canada.
 
 **Participants:**
 
-- Report — Whole reported project: Clinical stakeholders included physician leaders, nurses, and knowledge-translation and research partners. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Clinical stakeholders included physician leaders, nurses, and knowledge-translation and research partners.
 
 **Support:**
 
-- Report — Whole reported project: Facilitating stakeholders supported program staff through education, iterative workflow redesign, audit and feedback, and team huddles. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Facilitating stakeholders supported program staff through education, iterative workflow redesign, audit and feedback, and team huddles.
 
 ### 82. Juliette Brun; Pascal Le Masson; Benoit Weil (2019). Out of the picture? How incompatible knowledge and distant visual stimuli may foster idea generation. *Creat Innov Manag.*. https://doi.org/10.1111/caim.12311
 
@@ -1470,15 +1470,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: Student teams created a product to address a local social challenge. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Student teams created a product to address a local social challenge.
 
 **Participants:**
 
-- Report — Whole reported project: Twelve undergraduates participated. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Twelve undergraduates participated.
 
 **Support:**
 
-- Report — Whole reported project: A facilitator taught teams a weekly goal-setting script used with the StandUp feed. Note: The cited passage directly supports this description.
+- Report — Whole reported project: A facilitator taught teams a weekly goal-setting script used with the StandUp feed.
 
 ### 84. Wojciechowski, Lauren; Woubishet Teklu, Emnet; Cheruiyot, Nelson; Gebremeskel, Ruth; Otieno, Christine; Kramer, Julia (2026). Participant satisfaction with workshops to co-design family planning interventions in Ethiopia and Kenya. *CoDesign*. https://doi.org/10.1080/15710882.2026.2711792
 
@@ -1488,15 +1488,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — Whole reported project: Seven workshops were held in person, at Addis Ababa in Ethiopia and Nairobi in Kenya. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Seven workshops were held in person, at Addis Ababa in Ethiopia and Nairobi in Kenya.
 
 **Participants:**
 
-- Report — Whole reported project: Participants included married men, contraceptive users and providers of family planning. Note: The cited passage directly supports this description.
+- Report — Whole reported project: Participants included married men, contraceptive users and providers of family planning.
 
 **Support:**
 
-- Report — Whole reported project: On-site daycare was available for participants’ children when needed. Note: The cited passage directly supports this description.
+- Report — Whole reported project: On-site daycare was available for participants’ children when needed.
 
 ### 85. Jonathan Steinke; Berta Ortiz-Crespo; Jacob van Etten; Anna Müller (2021). Participatory design of digital innovation in agricultural research-for-development: insights from practice. *Agricultural Systems*. https://doi.org/10.1016/j.agsy.2021.103313
 
@@ -1506,16 +1506,16 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report: The report draws on participatory digital-agriculture design projects in sub-Saharan Africa and Latin America. Note: The original report describes this study-level context or research sample.
-- Case — Seed Information Exchange Platform: The Seed Information Exchange Platform was developed in Ethiopia. Note: The cited passage directly supports this description.
+- Report: The report draws on participatory digital-agriculture design projects in sub-Saharan Africa and Latin America.
+- Case — Seed Information Exchange Platform: The Seed Information Exchange Platform was developed in Ethiopia.
 
 **Participants:**
 
-- Case — Seed Information Exchange Platform: The project involved Integrated Seed Sector Development Ethiopia and public seed companies. Note: The cited passage directly supports this description.
+- Case — Seed Information Exchange Platform: The project involved Integrated Seed Sector Development Ethiopia and public seed companies.
 
 **Support:**
 
-- Case — Seed Information Exchange Platform: The team created eleven personas in a workshop to bring different user perspectives into prototyping. Note: The cited passage directly supports this description.
+- Case — Seed Information Exchange Platform: The team created eleven personas in a workshop to bring different user perspectives into prototyping.
 
 ### 86. Jacki Liddle; Peter Worthy; Dennis Frost; Eileen Taylor; Dubhglas Taylor (2022). Partnering with people living with dementia and care partners in technology research and design: Reflections and recommendations. *Australian Occupational Therapy Journal*. https://doi.org/10.1111/1440-1630.12843
 
@@ -1525,17 +1525,17 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report: A shared reflection covered three participatory research and technology-design studies. Note: The original report describes this study-level context or research sample.
-- Case — Florence Project: The Florence Project was a participatory design research program involving technology. Note: The cited passage directly supports this description.
+- Report: A shared reflection covered three participatory research and technology-design studies.
+- Case — Florence Project: The Florence Project was a participatory design research program involving technology.
 
 **Participants:**
 
-- Report: Five research-team members, including living-experience experts, an occupational therapist and an interaction designer, conducted the shared reflection. Note: The original report describes this study-level context or research sample.
-- Case — Florence Project: Experts with lived experience helped guide the Florence Project and gave feedback on the technology being designed. Note: The cited passage directly supports this description.
+- Report: Five research-team members, including living-experience experts, an occupational therapist and an interaction designer, conducted the shared reflection.
+- Case — Florence Project: Experts with lived experience helped guide the Florence Project and gave feedback on the technology being designed.
 
 **Support:**
 
-- Case — Florence Project: People were asked what accessibility supports they required. Note: The cited passage directly supports this description.
+- Case — Florence Project: People were asked what accessibility supports they required.
 
 ### 87. Farr, Michelle (2018). Power dynamics and collaborative mechanisms in co-production and co-design processes. *Critical Social Policy*. https://doi.org/10.1177/0261018317747444
 
@@ -1547,17 +1547,17 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report: Two cases compared an NHS breast-cancer service and a local-government innovation team. Note: The original report describes this study-level context or research sample.
-- Case — NHS breast cancer services: The NHS case involved experience-based co-design in breast cancer services at two urban hospitals. Note: The cited passage directly supports this description.
+- Report: Two cases compared an NHS breast-cancer service and a local-government innovation team.
+- Case — NHS breast cancer services: The NHS case involved experience-based co-design in breast cancer services at two urban hospitals.
 
 **Participants:**
 
-- Report: The NHS evaluation included interviews with seven patients and 17 staff; the local-government evaluation included interviews with 17 staff and two focus groups. Note: The original report describes this study-level context or research sample.
-- Case — NHS breast cancer services: The NHS case included patients and staff participating in co-design activities. Note: The cited passage directly supports this description.
+- Report: The NHS evaluation included interviews with seven patients and 17 staff; the local-government evaluation included interviews with 17 staff and two focus groups.
+- Case — NHS breast cancer services: The NHS case included patients and staff participating in co-design activities.
 
 **Support:**
 
-- Case — NHS breast cancer services: Facilitators helped create space for co-design groups to identify shared goals and means of achieving them. Note: The cited passage directly supports this description.
+- Case — NHS breast cancer services: Facilitators helped create space for co-design groups to identify shared goals and means of achieving them.
 
 ### 88. Miller, Luke; Shanley, Dianne C.; Page, Marjad; Webster, Heidi; Liu, Wei; Reid, Natasha; Shelton, Doug; West, Karen; Marshall, Joan; Hawkins, Erinn (2022). Preventing Drift through Continued Co-Design with a First Nations Community: Refining the Prototype of a Tiered FASD Assessment. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph191811226
 
@@ -1633,7 +1633,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report: Participatory design projects were conducted in community schools in Bintaro, Tangerang Selatan, Indonesia. Note: The original report describes this study-level context or research sample.
+- Report: Participatory design projects were conducted in community schools in Bintaro, Tangerang Selatan, Indonesia.
 - Case — Bintaro community school design study: The study was conducted in privately run community schools serving low-income families.
 
 **Participants:**
@@ -1673,12 +1673,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report: The study involved software organizations in New Zealand, India and North America. Note: The original report describes this study-level context or research sample.
+- Report: The study involved software organizations in New Zealand, India and North America.
 - Case — Observed New Zealand team meeting: A combined meeting was held for three teams in New Zealand.
 
 **Participants:**
 
-- Report: The methods report 58 participants from 23 software organizations: 26 in New Zealand, 28 in India and four in North America. Note: The original report describes this study-level context or research sample.
+- Report: The methods report 58 participants from 23 software organizations: 26 in New Zealand, 28 in India and four in North America.
 - Case — Observed New Zealand team meeting: Members of three teams and an Agile coach participated in the meeting.
 
 **Support:**
@@ -1693,12 +1693,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report: The first survey covered companies in the UK and the Netherlands; subsequent interviews were conducted in the UK. Note: The original report describes this study-level context or research sample.
+- Report: The first survey covered companies in the UK and the Netherlands; subsequent interviews were conducted in the UK.
 - Case — Chemicals manufacturer customer visits: A chemicals manufacturer was discussed in an interview.
 
 **Participants:**
 
-- Report: The first phase surveyed 55 project managers in 40 companies; the second comprised 70 interviews with project team members and managers across 25 companies. Note: The original report describes this study-level context or research sample.
+- Report: The first phase surveyed 55 project managers in 40 companies; the second comprised 70 interviews with project team members and managers across 25 companies.
 - Case — Chemicals manufacturer customer visits: Technical and commercial staff made joint customer visits.
 
 **Support:**
@@ -1713,12 +1713,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report: The study concerned a Filipino company-sponsored IT capstone program integrating Agile methodology. Note: The original report describes this study-level context or research sample.
+- Report: The study concerned a Filipino company-sponsored IT capstone program integrating Agile methodology.
 - Case — Student group affected by illness: An Agile software-development capstone project in a Bachelor of Science in IT program.
 
 **Participants:**
 
-- Report: Survey data covered 90 IT students across four academic years; faculty advisers also wrote observations about their student groups. Note: The original report describes this study-level context or research sample.
+- Report: Survey data covered 90 IT students across four academic years; faculty advisers also wrote observations about their student groups.
 - Case — Student group affected by illness: Group members worked with a faculty adviser.
 
 **Support:**
@@ -1731,7 +1731,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report: Three workshops were held in person at a UK university and the final workshop online. Note: The original report describes this study-level context or research sample.
+- Report: Three workshops were held in person at a UK university and the final workshop online.
 - Case — Healthcare decarbonisation e-resource workshops: Four workshops developed an e-resource on healthcare decarbonisation.
 
 **Participants:**
@@ -1749,12 +1749,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report: A university makerspace supported participatory design of assistive technology with people connected to disability advocacy. Note: The original report describes this study-level context or research sample.
+- Report: A university makerspace supported participatory design of assistive technology with people connected to disability advocacy.
 - Case — P3 turn-signal extender project: P3 developed a turn-signal extender for driving.
 
 **Participants:**
 
-- Report: The study involved four undergraduates and one graduate student with disabilities, a medical professional, and a university disability-services staff member. Note: The original report describes this study-level context or research sample.
+- Report: The study involved four undergraduates and one graduate student with disabilities, a medical professional, and a university disability-services staff member.
 - Case — P3 turn-signal extender project: P3 was a computer science student.
 
 **Support:**
@@ -1769,12 +1769,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report: The study combined short-term social-robot design workshops and a seven-week university social-robotics course project. Note: The original report describes this study-level context or research sample.
+- Report: The study combined short-term social-robot design workshops and a seven-week university social-robotics course project.
 - Case — Tampere social robotics course: The design project took place in Tampere University’s social robotics course.
 
 **Participants:**
 
-- Report: The projects included high-school and university students in short workshops and a university-course project. Note: The original report describes this study-level context or research sample.
+- Report: The projects included high-school and university students in short workshops and a university-course project.
 - Case — Tampere social robotics course: Nineteen university students formed seven teams.
 
 **Support:**
@@ -1789,12 +1789,12 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report: Two studies concerned service innovation at four libraries: Study 1 at Library 1 and Study 2 at Libraries 2–4. Note: The original report describes this study-level context or research sample.
+- Report: Two studies concerned service innovation at four libraries: Study 1 at Library 1 and Study 2 at Libraries 2–4.
 - Case — Library 1 design experiments: Two field experiments took place at Library 1.
 
 **Participants:**
 
-- Report: The professional samples comprised 20 people in Study 1 and 25 in Study 2; 46 and 60 library users respectively registered for the two studies. Note: The original report describes this study-level context or research sample.
+- Report: The professional samples comprised 20 people in Study 1 and 25 in Study 2; 46 and 60 library users respectively registered for the two studies.
 - Case — Library 1 design experiments: Each experiment included three co-design teams of two users and two professionals each.
 
 **Support:**
@@ -1807,8 +1807,8 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Case — Participatory literacy app design project: Children and adult co-designers worked on a literacy app for a special education classroom. Note: The passage identifies this characteristic within the specified scope.
-- Report — Whole report: Four design workshops over six weeks developed a literacy application for a special education classroom. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Case — Participatory literacy app design project: Children and adult co-designers worked on a literacy app for a special education classroom.
+- Report — Whole report: Four design workshops over six weeks developed a literacy application for a special education classroom.
 
 **Participants:**
 
@@ -1817,7 +1817,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Support:**
 
-- Case — Participatory literacy app design project: Adults supported the children to create visual and audio artefacts during the second workshop. Note: The passage identifies this characteristic within the specified scope.
+- Case — Participatory literacy app design project: Adults supported the children to create visual and audio artefacts during the second workshop.
 
 ### 102. Kirwin B Matthews; Maureen C Tanner (2022). THE INFLUENCE OF NATIONAL CULTURE DIMENSIONS ON AGILE PRACTICES: THE CASE OF SOUTH AFRICAN SOFTWARE DEVELOPMENT TEAMS. *IADIS INTERNATIONAL JOURNAL ON COMPUTER SCIENCE AND INFORMATION SYSTEMS*. https://doi.org/10.33965/ijcsis_2022170206
 
@@ -1827,15 +1827,15 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Report — South African Agile interview study: The study examined Agile practices in South African software development teams. Note: The passage identifies this characteristic within the specified scope.
+- Report — South African Agile interview study: The study examined Agile practices in South African software development teams.
 
 **Participants:**
 
-- Report — South African Agile interview study: The study conducted 26 interviews with project team members and stakeholders across teams and companies. Note: The passage identifies this characteristic within the specified scope.
+- Report — South African Agile interview study: The study conducted 26 interviews with project team members and stakeholders across teams and companies.
 
 **Support:**
 
-- Case — Account of interviewee P26: P26 described using planning poker to obtain different perspectives and reach agreement on a sprint commitment. Note: The passage identifies this characteristic within the specified scope.
+- Case — Account of interviewee P26: P26 described using planning poker to obtain different perspectives and reach agreement on a sprint commitment.
 
 ### 103. Nadia Rene Odlum; Morwenna Collett (2022). The Right to Play: Snakes and Ladders. *The Journal of Public Space*. https://doi.org/10.32891/jps.v7i2.1501
 
@@ -1843,17 +1843,17 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 **Setting:**
 
-- Case — Snakes and Ladders mural: The public art project created a mural in Sydney Olympic Park. Note: The passage identifies this characteristic within the specified scope.
-- Report — Whole report: The public art project created a 50-metre ground mural in Sydney Olympic Park commissioned by its authority. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Case — Snakes and Ladders mural: The public art project created a mural in Sydney Olympic Park.
+- Report — Whole report: The public art project created a 50-metre ground mural in Sydney Olympic Park commissioned by its authority.
 
 **Participants:**
 
-- Case — Snakes and Ladders mural: The artists Digby Webster and Nadia Odlum collaborated on the artwork. Note: The passage identifies this characteristic within the specified scope.
-- Report — Whole report: Two artists collaborated; one had an art mentor, and volunteers helped during painting. Note: Whole-report overview; the cited passages support the elements of the stated characteristic.
+- Case — Snakes and Ladders mural: The artists Digby Webster and Nadia Odlum collaborated on the artwork.
+- Report — Whole report: Two artists collaborated; one had an art mentor, and volunteers helped during painting.
 
 **Support:**
 
-- Case — Snakes and Ladders mural: Art mentor Rosell Flatley supported Digby Webster in the studio and on site. Note: The passage identifies this characteristic within the specified scope.
+- Case — Snakes and Ladders mural: Art mentor Rosell Flatley supported Digby Webster in the studio and on site.
 
 ### 104. Vivek Rao; George W. Moore; Osita Anders Udekwu; Björn Hartmann (2020). Tracing stories across the design process: a study of engineering students’ engagement with storytelling in an undergraduate human-centered design course. *International journal of engineering education*. [DOI not recorded]
 
