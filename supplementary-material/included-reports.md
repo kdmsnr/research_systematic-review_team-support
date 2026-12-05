@@ -2,7 +2,7 @@
 
 The authors' original contributions are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); any third-party material remains subject to its own rights.
 
-The synthesis includes descriptions that met the six-condition review criteria. A report with an eligible component could contribute only those descriptions whose support and outcomes were attributable to eligible components. Descriptions involving an ineligible or unresolved component, or lacking a complete match to eligible components, were excluded. Extraction required the original article to connect an identifiable support practice to an outcome for the team or member in that account. Characteristics describe each report or case and can extend beyond the findings used in the synthesis. The review lead reported human review of the eligibility decisions from the component checks on 22 and 24 November 2026. The synthesis also incorporates later reassessments based on selected JBI items. The appraisal file gives the scope of the recorded judgments.
+The synthesis includes descriptions that met the six-condition review criteria. A report with an eligible component could contribute only those descriptions whose support and outcomes were attributable to eligible components. Descriptions involving an ineligible or unresolved component, or lacking a complete match to eligible components, were excluded. Extraction required the original article to connect an identifiable support practice to an outcome for the team or member in that account. Characteristics describe each report or case and can extend beyond the findings used in the synthesis. The review lead reported human review of the eligibility decisions from the component checks on 22 and 24 November 2026. The synthesis also incorporates selected-item appraisals and subsequent source and coding checks by Codex for both retained and withheld descriptions. The appraisal file gives the scope of the recorded judgments.
 
 Report and case scopes are distinguished. A missing characteristic means it was not extracted; it does not establish that it was not reported. Some text is withheld where it overlaps source passages.
 
@@ -48,7 +48,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 ### 3. Srivastava, Pallavi; Jain, Shilpi (2017). A leadership framework for distributed self-organized scrum teams. *Team Performance Management*. https://doi.org/10.1108/tpm-06-2016-0033
 
-- Synthesis scope: 5 descriptions are retained and 4 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 8 descriptions are retained and 1 description is excluded under the component assessment rule.
 
 **Study design:** Two-phase qualitative interview study.
 
@@ -66,7 +66,25 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Distributed Scrum interview study: Managers or Scrum masters used tools to enhance communication.
 
-### 4. Binkhorst, F.; Poortman, C.L.; Van Joolingen, W.R. (2017). A qualitative analysis of teacher design teams: In-depth insights into their process and links with their outcomes. *Studies In Educational Evaluation*. https://doi.org/10.1016/j.stueduc.2017.10.001
+### 4. Mazzarella, Francesco; May, Andrew; Mitchell, Val (2021). A methodological framework for crafting situated services. *Journal of Service Management*. https://doi.org/10.1108/josm-05-2020-0188
+
+**Study design:** Participatory qualitative case studies.
+
+**Setting:**
+
+- Report — Participatory cases and framework evaluation: The framework drew on two participatory case studies with textile artisans in the United Kingdom and South Africa and was subsequently evaluated. Note: The cases are distinguished from the subsequent evaluation; the expert interview location is not inferred from the case locations.
+- Case — Textile artisan case studies: Participatory case studies were conducted in Nottingham and Cape Town.
+
+**Participants:**
+
+- Report: The evaluation also included interviews with six specialists in designing services for social innovation.
+- Case — Textile artisan case studies: The cases involved textile artisan communities.
+
+**Support:**
+
+- Case — Textile artisan case studies: Both cases used co-creation workshops and roundtable discussions.
+
+### 5. Binkhorst, F.; Poortman, C.L.; Van Joolingen, W.R. (2017). A qualitative analysis of teacher design teams: In-depth insights into their process and links with their outcomes. *Studies In Educational Evaluation*. https://doi.org/10.1016/j.stueduc.2017.10.001
 
 **Study design:** Qualitative multiple-case study.
 
@@ -84,9 +102,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Three teacher design teams: Team coaches chaired meetings and provided pedagogical expertise.
 
-### 5. Letourneau, Susan M.; Bennett, Dorothy; McMillan Culp, Katherine; Mohabir, Priya; Schloss, Dana; Liu, ChangChia James; Honey, Margaret (2021). A Shift in Authority: Applying Transformational and Distributed Leadership Models to Create Inclusive Informal STEM Learning Environments. *Curator The Museum Journal*. https://doi.org/10.1111/cura.12418
-
-- Synthesis scope: 1 description is retained and 2 descriptions are excluded under the component assessment rule.
+### 6. Letourneau, Susan M.; Bennett, Dorothy; McMillan Culp, Katherine; Mohabir, Priya; Schloss, Dana; Liu, ChangChia James; Honey, Margaret (2021). A Shift in Authority: Applying Transformational and Distributed Leadership Models to Create Inclusive Informal STEM Learning Environments. *Curator The Museum Journal*. https://doi.org/10.1111/cura.12418
 
 **Study design:** Reflective qualitative institutional case accounts.
 
@@ -104,7 +120,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Rethinking Authority and Visitor Agency workshop: Members of research, exhibits and youth-development teams planned and facilitated the conference. Note: The source uses conference here. Its identification with the workshop is inferred from consecutive descriptions, rather than explicitly defined, and a different event is not ruled out.
 
-### 6. Xie, Lei; Kogut, Ashlynn; Beyerlein, Michael; Boehm, Rodney (2021). A temporal model of team mentoring: a grounded theory approach. *European Journal of Engineering Education*. https://doi.org/10.1080/03043797.2021.1946680
+### 7. Xie, Lei; Kogut, Ashlynn; Beyerlein, Michael; Boehm, Rodney (2021). A temporal model of team mentoring: a grounded theory approach. *European Journal of Engineering Education*. https://doi.org/10.1080/03043797.2021.1946680
 
 **Study design:** Qualitative grounded theory study.
 
@@ -122,7 +138,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Engineering design competition: Mentors asked teams to explain their design process.
 
-### 7. Jaime Perales-Puchalt; Mariola Acosta-Rullán; Mariana Ramírez-Mantilla; Paul Espinoza-Kissell; Eric D. Vidoni; Michelle Niedens; Edward F. Ellerbeck; Ladson Hinton; Linda Loera; A. Susana Ramírez; Esther Lara; Amber Watts; Kristine Williams; Jason Resendez; Jeffrey Burns (2022). A Text Messaging Intervention to Support Latinx Family Caregivers of Individuals With Dementia (CuidaTEXT): Development and Usability Study. *JMIR Aging*. https://doi.org/10.2196/35625
+### 8. Jaime Perales-Puchalt; Mariola Acosta-Rullán; Mariana Ramírez-Mantilla; Paul Espinoza-Kissell; Eric D. Vidoni; Michelle Niedens; Edward F. Ellerbeck; Ladson Hinton; Linda Loera; A. Susana Ramírez; Esther Lara; Amber Watts; Kristine Williams; Jason Resendez; Jeffrey Burns (2022). A Text Messaging Intervention to Support Latinx Family Caregivers of Individuals With Dementia (CuidaTEXT): Development and Usability Study. *JMIR Aging*. https://doi.org/10.2196/35625
 
 **Study design:** Qualitative description and thematic analysis.
 
@@ -138,7 +154,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Advisory-board feedback: The advisory board suggested edits to make keyword names simpler.
 
-### 8. Brown, Phil; Baldassarre, Brian; Konietzko, Jan; Bocken, Nancy; Balkenende, Ruud (2021). A tool for collaborative circular proposition design. *Journal of Cleaner Production*. https://doi.org/10.1016/j.jclepro.2021.126354
+### 9. Brown, Phil; Baldassarre, Brian; Konietzko, Jan; Bocken, Nancy; Balkenende, Ruud (2021). A tool for collaborative circular proposition design. *Journal of Cleaner Production*. https://doi.org/10.1016/j.jclepro.2021.126354
 
 - Synthesis scope: 5 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -158,7 +174,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Six tool-demonstration workshops: Teams used a canvas while being facilitated.
 
-### 9. Elizabeth A O’Donnell; Aricca D Van Citters; Inas S Khayal; Matthew M Wilson; David Gustafson; Amber E Barnato; Andrea C Buccellato; Colleen Young; Megan M Holthoff; Eugene Korsunskiy; Stephanie C Tomlin; Amelia M Cullinan; Alexandra C Steinbaugh; Jennifer J Hinson; Kristen R Johnson; Andrew Williams; Ruth M Thomson; Janet M Haines; Anne B Holmes; Ann D Bradley; Eugene C Nelson; Kathryn B Kirkland (2024). A Web-Based Peer Support Network to Help Care Partners of People With Serious Illness: Co-Design Study. *JMIR Human Factors*. https://doi.org/10.2196/53194
+### 10. Elizabeth A O’Donnell; Aricca D Van Citters; Inas S Khayal; Matthew M Wilson; David Gustafson; Amber E Barnato; Andrea C Buccellato; Colleen Young; Megan M Holthoff; Eugene Korsunskiy; Stephanie C Tomlin; Amelia M Cullinan; Alexandra C Steinbaugh; Jennifer J Hinson; Kristen R Johnson; Andrew Williams; Ruth M Thomson; Janet M Haines; Anne B Holmes; Ann D Bradley; Eugene C Nelson; Kathryn B Kirkland (2024). A Web-Based Peer Support Network to Help Care Partners of People With Serious Illness: Co-Design Study. *JMIR Human Factors*. https://doi.org/10.2196/53194
 
 - Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
 
@@ -176,7 +192,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Regional network co-design: Researchers facilitated the co-design process and the team reviewed design exercises during sessions.
 
-### 10. Manuela Taboada; Jane Turner; Jen Seevinck; Marcus Foth (2024). A worldbuilding approach for pluriversality in codesign. *CoDesign*. https://doi.org/10.1080/15710882.2024.2349607
+### 11. Manuela Taboada; Jane Turner; Jen Seevinck; Marcus Foth (2024). A worldbuilding approach for pluriversality in codesign. *CoDesign*. https://doi.org/10.1080/15710882.2024.2349607
 
 **Study design:** Qualitative narrative inquiry with two case studies.
 
@@ -194,7 +210,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Tabletop RPG worldbuilding workshop: Facilitators answered questions and offered provocations to deepen the design work.
 
-### 11. Sarah M. Wilson; Judith Montenegro; Lisvel A. Matos; Carrie B. Dombeck; Carolina Mejia; Jamilah Taylor; Aleida Espinal; Megan A. Reaves; Cristofer Navas; Samantha Fortier; Reeva Kandel; Amy Corneli (2026). Acción PrEP: A Multi‐Method Pilot Design to Assess the Feasibility of Community Co‐Designed Implementation Strategies to Advance PrEP Uptake Among Latines in the U.S. South. *Journal of the International AIDS Society*. https://doi.org/10.1002/jia2.70196
+### 12. Sarah M. Wilson; Judith Montenegro; Lisvel A. Matos; Carrie B. Dombeck; Carolina Mejia; Jamilah Taylor; Aleida Espinal; Megan A. Reaves; Cristofer Navas; Samantha Fortier; Reeva Kandel; Amy Corneli (2026). Acción PrEP: A Multi‐Method Pilot Design to Assess the Feasibility of Community Co‐Designed Implementation Strategies to Advance PrEP Uptake Among Latines in the U.S. South. *Journal of the International AIDS Society*. https://doi.org/10.1002/jia2.70196
 
 - Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
 
@@ -214,7 +230,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Acción PrEP co-design workgroup: LITS and Duke co-facilitated the workgroup meetings.
 
-### 12. Groen, Robert P. (2024). Action learning within the Dutch public sector: tools for facilitators. *Action Learning Research and Practice*. https://doi.org/10.1080/14767333.2023.2293400
+### 13. Groen, Robert P. (2024). Action learning within the Dutch public sector: tools for facilitators. *Action Learning Research and Practice*. https://doi.org/10.1080/14767333.2023.2293400
 
 - Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
 
@@ -234,7 +250,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Dutch public-sector change program: The facilitator and sets used and adapted conceptual tools to analyse change and make decisions.
 
-### 13. Stacie Attrill; Kristen Foley; Chris Brebner (2025). Action-research of co-designed practice-placement models that ‘worked’ in shifting contexts of allied health industry, workforce and policy. *BMC Health Services Research*. https://doi.org/10.1186/s12913-025-13758-7
+### 14. Stacie Attrill; Kristen Foley; Chris Brebner (2025). Action-research of co-designed practice-placement models that ‘worked’ in shifting contexts of allied health industry, workforce and policy. *BMC Health Services Research*. https://doi.org/10.1186/s12913-025-13758-7
 
 **Study design:** Realist qualitative action research.
 
@@ -252,9 +268,9 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Placement model project: Placement facilitators liaised with service providers and bridged them to the university research team.
 
-### 14. Salihu, Yazidu; Bass, Julian; Iyawa, Gloria (2024). ACTIVITIES TAILORING WITHIN AGILE SCRUM ROLES: A CASE OF NIGERIAN HEALTHCARE INFORMATION SYSTEMS DEVELOPMENT. *Journal of international technology and information management*. https://doi.org/10.58729/1941-6679.1603
+### 15. Salihu, Yazidu; Bass, Julian; Iyawa, Gloria (2024). ACTIVITIES TAILORING WITHIN AGILE SCRUM ROLES: A CASE OF NIGERIAN HEALTHCARE INFORMATION SYSTEMS DEVELOPMENT. *Journal of international technology and information management*. https://doi.org/10.58729/1941-6679.1603
 
-- Synthesis scope: 1 description is retained and 3 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 2 descriptions are retained and 2 descriptions are excluded under the component assessment rule.
 
 **Study design:** Qualitative case study with grounded-theory-informed analysis.
 
@@ -272,7 +288,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Medical records project described by H3: The Scrum master organised agile training for the team.
 
-### 15. Áine Aventin; Stephan Rabie; Sarah Skeen; Mark Tomlinson; Moroesi Makhetha; Zanele Siqabatiso; Maria Lohan; Mike Clarke; Lynne Lohfeld; Allen Thurston; Jackie Stewart (2021). Adaptation of a gender-transformative sexual and reproductive health intervention for adolescent boys in South Africa and Lesotho using intervention mapping. *Global Health Action*. https://doi.org/10.1080/16549716.2021.1927329
+### 16. Áine Aventin; Stephan Rabie; Sarah Skeen; Mark Tomlinson; Moroesi Makhetha; Zanele Siqabatiso; Maria Lohan; Mike Clarke; Lynne Lohfeld; Allen Thurston; Jackie Stewart (2021). Adaptation of a gender-transformative sexual and reproductive health intervention for adolescent boys in South Africa and Lesotho using intervention mapping. *Global Health Action*. https://doi.org/10.1080/16549716.2021.1927329
 
 **Study design:** Focus groups in participatory intervention mapping (candidate stage: approval was not covered by the earlier review record); Participatory intervention mapping using focus-group and literature findings (candidate stage: approval was not covered by the earlier review record).
 
@@ -288,7 +304,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Intervention-mapping discussion: Whole-team discussion was structured using a set of questions.
 
-### 16. Tari Forrester‐Bowling; James J. Lucas; Andrew D. Brown; Stephanie Bennetts; Renae Carolin; Josh Hayward; Debbie Scott; Anna Peeters; James McLure (2024). Adapting Group Model Building for Mental Healthcare: A Participatory Co‐Design Approach. *International Journal of Mental Health Nursing*. https://doi.org/10.1111/inm.13451
+### 17. Tari Forrester‐Bowling; James J. Lucas; Andrew D. Brown; Stephanie Bennetts; Renae Carolin; Josh Hayward; Debbie Scott; Anna Peeters; James McLure (2024). Adapting Group Model Building for Mental Healthcare: A Participatory Co‐Design Approach. *International Journal of Mental Health Nursing*. https://doi.org/10.1111/inm.13451
 
 **Study design:** Qualitative participatory process evaluation.
 
@@ -304,7 +320,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: The first group model-building workshop used an initial hopes-and-fears activity.
 
-### 17. Pádraig Cantillon-Murphy; John McSweeney; Louise Burgoyne; Colm O’Tuathaigh; Siún O’Flynn; George Shorten (2015). Addressing Biomedical Problems Through Interdisciplinary Learning: A Feasibility Study. *International Journal of Engineering Education*. [DOI not recorded]
+### 18. Pádraig Cantillon-Murphy; John McSweeney; Louise Burgoyne; Colm O’Tuathaigh; Siún O’Flynn; George Shorten (2015). Addressing Biomedical Problems Through Interdisciplinary Learning: A Feasibility Study. *International Journal of Engineering Education*. [DOI not recorded]
 
 - Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
 - PDF bibliographic note: Publisher proof; first-page proof header identifies volume 31, number 1(B), 2015; final pagination and version are not confirmed.
@@ -323,7 +339,25 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Biomedical design module and one laparoscopic retraction team: A clinical mentor provided feedback during one team’s selection of a laparoscopic retraction design.
 
-### 18. Paasivaara, Maria; Lassenius, Casper (2014). Agile coaching for global software development. *Journal of Software Evolution and Process*. https://doi.org/10.1002/smr.1577
+### 19. Olszewski, Mieszko Franciszek (2026). Agile Coach or Creativity Coach? How Scrum Masters and Agile Coaches Foster Creativity‐Conducive Spaces in Agile Software Teams. *Creativity and Innovation Management*. https://doi.org/10.1111/caim.70038
+
+- Synthesis scope: 1 description is retained and 2 descriptions are excluded under the component assessment rule.
+
+**Study design:** Qualitative interviews with scrum masters and agile coaches and literature-informed content analysis.
+
+**Setting:**
+
+- Report: Most interview participants were dispersed across cities in Poland.
+
+**Participants:**
+
+- Report: Twenty-eight participants were recruited, comprising 15 men and 13 women.
+
+**Support:**
+
+- Report: Interviewees reported supporting teams in planning activities.
+
+### 20. Paasivaara, Maria; Lassenius, Casper (2014). Agile coaching for global software development. *Journal of Software Evolution and Process*. https://doi.org/10.1002/smr.1577
 
 - Bibliographic note: the source record lists 2012; the journal year above follows the verified PDF.
 
@@ -341,7 +375,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: During mentoring, coaches provided daily support and facilitated activities including planning, estimation, retrospectives and daily meetings.
 
-### 19. Laduca, Brian; Ausdenmoore, Adrienne; Katz-Buonincontro, Jen; Hallinan, Kevin Patrick; Marshall, Karlos (2017). An Arts-Based Instructional Model for Student Creativity in Engineering Design. *International Journal of Engineering Pedagogy (iJEP)*. https://doi.org/10.3991/ijep.v7i1.6335
+### 21. Laduca, Brian; Ausdenmoore, Adrienne; Katz-Buonincontro, Jen; Hallinan, Kevin Patrick; Marshall, Karlos (2017). An Arts-Based Instructional Model for Student Creativity in Engineering Design. *International Journal of Engineering Pedagogy (iJEP)*. https://doi.org/10.3991/ijep.v7i1.6335
 
 **Study design:** Descriptive stakeholder-feedback account within an interdisciplinary action-research pilot.
 
@@ -357,7 +391,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Unmanned-aircraft team: Police and emergency medical professionals gave input on the team’s proposed drone.
 
-### 20. Salihu, Yazidu Buba; Bass, Julian Michael; Iyawa, Gloria Ejehiohen (2026). An Empirical Process Model for Agile Practitioners Developing Healthcare Software. *IET Software*. https://doi.org/10.1049/sfw2/6862755
+### 22. Salihu, Yazidu Buba; Bass, Julian Michael; Iyawa, Gloria Ejehiohen (2026). An Empirical Process Model for Agile Practitioners Developing Healthcare Software. *IET Software*. https://doi.org/10.1049/sfw2/6862755
 
 - Synthesis scope: 4 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -375,9 +409,9 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Nigerian practitioner P20: A practitioner described removing obstacles and facilitating sprint ceremonies.
 
-### 21. Spiegler, Simone V.; Heinecke, Christoph; Wagner, Stefan (2021). An empirical study on changing leadership in agile teams. *Empirical Software Engineering*. https://doi.org/10.1007/s10664-021-09949-5
+### 23. Spiegler, Simone V.; Heinecke, Christoph; Wagner, Stefan (2021). An empirical study on changing leadership in agile teams. *Empirical Software Engineering*. https://doi.org/10.1007/s10664-021-09949-5
 
-- Synthesis scope: 6 descriptions are retained and 4 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 9 descriptions are retained and 1 description is excluded under the component assessment rule.
 
 **Study design:** Constructivist grounded theory.
 
@@ -394,7 +428,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: Some Scrum Masters reported adapting the Scrum method to teams.
 
-### 22. Anna Jolliff; Ryan J. Coller; Hannah Kearney; Gemma Warner; James A. Feinstein; Michelle A. Chui; Steve O'Brien; Misty Willey; Barbara Katz; Theodore D. Bach; Nicole E. Werner (2024). An mHealth Design to Promote Medication Safety in Children with Medical Complexity. *Applied Clinical Informatics*. https://doi.org/10.1055/a-2214-8000
+### 24. Anna Jolliff; Ryan J. Coller; Hannah Kearney; Gemma Warner; James A. Feinstein; Michelle A. Chui; Steve O'Brien; Misty Willey; Barbara Katz; Theodore D. Bach; Nicole E. Werner (2024). An mHealth Design to Promote Medication Safety in Children with Medical Complexity. *Applied Clinical Informatics*. https://doi.org/10.1055/a-2214-8000
 
 - PDF bibliographic note: The accepted manuscript appeared online in 2023; the journal article was published online in January 2024.
 - Bibliographic note: the source record lists 2023; the journal year above follows the verified PDF.
@@ -414,9 +448,9 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Co-design facilitation: The facilitator invited quieter participants to contribute.
 
-### 23. Jane Farmer; Karen Carlisle; Virginia Dickson-Swift; Simon Teasdale; Amanda Kenny; Judy Taylor; Felicity Croker; Karen Marini; Mark Gussy (2018). Applying social innovation theory to examine how community co-designed health services develop: using a case study approach and mixed methods. *BMC Health Services Research*. https://doi.org/10.1186/s12913-018-2852-0
+### 25. Jane Farmer; Karen Carlisle; Virginia Dickson-Swift; Simon Teasdale; Amanda Kenny; Judy Taylor; Felicity Croker; Karen Marini; Mark Gussy (2018). Applying social innovation theory to examine how community co-designed health services develop: using a case study approach and mixed methods. *BMC Health Services Research*. https://doi.org/10.1186/s12913-018-2852-0
 
-- Synthesis scope: 3 descriptions are retained and 2 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 4 descriptions are retained and 1 description is excluded under the component assessment rule.
 
 **Study design:** Abductive qualitative comparative case study.
 
@@ -432,7 +466,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: External facilitation brought resources together.
 
-### 24. Bart Daemen; Konstantinos Tsilionis; Oktay Turetken (2025). Balancing organizational alignment, team autonomy, and control in large-scale agile organizations. *Information and Software Technology*. https://doi.org/10.1016/j.infsof.2025.107998
+### 26. Bart Daemen; Konstantinos Tsilionis; Oktay Turetken (2025). Balancing organizational alignment, team autonomy, and control in large-scale agile organizations. *Information and Software Technology*. https://doi.org/10.1016/j.infsof.2025.107998
 
 **Study design:** Interpretive qualitative case study.
 
@@ -448,7 +482,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: Standards were collectively established and disseminated across the organization.
 
-### 25. Samantha Scarpinella; Courtney Cole; Sarah Ritter; Susan Mohammad; Kathryn Jablokow; Scarlett Miller (2023). Can We Get an Intervention, Please? The Utility of Teaming Interventions on Engineering Design Student Psychological Safety. *Journal of Mechanical Design*. https://doi.org/10.1115/1.4062395
+### 27. Samantha Scarpinella; Courtney Cole; Sarah Ritter; Susan Mohammad; Kathryn Jablokow; Scarlett Miller (2023). Can We Get an Intervention, Please? The Utility of Teaming Interventions on Engineering Design Student Psychological Safety. *Journal of Mechanical Design*. https://doi.org/10.1115/1.4062395
 
 **Study design:** Non-randomized historical cohort comparison.
 
@@ -464,7 +498,24 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — First-year engineering design course: Instructor-led reflection and staged videos introduced team psychological safety and four role assignments.
 
-### 26. Conyers, Hayley; Sakuma, Yoshiko; Jannaway, Tracey; Cowan, Alex; Tucker, Joseph D.; Kpokiri, Eneyi Edith; Wu, Dan (2025). Co-creating inclusive sexual health services for middle-aged and older adults, including disabled people, in England: an innovative participatory approach within the field of sexual health. *Sexual Health*. https://doi.org/10.1071/sh25022
+### 28. Jeanette Kirk; Thomas Bandholm; Ove Andersen; Rasmus Skov Husted; Tine Tjørnhøj-Thomsen; Per Nilsen; Mette Merete Pedersen (2021). Challenges in co-designing an intervention to increase mobility in older patients: a qualitative study. *Journal of Health Organization and Management*. https://doi.org/10.1108/jhom-02-2020-0049
+
+**Study design:** Qualitative thematic content analysis of a co-design case.
+
+**Setting:**
+
+- Report: Two hospitals in Denmark.
+
+**Participants:**
+
+- Case — Patient and relative workshop: A workshop included five patients and five relatives.
+- Report: Five co-design workshops involved health professionals, patients and relatives.
+
+**Support:**
+
+- Report: Researchers facilitated smaller groups during the workshops.
+
+### 29. Conyers, Hayley; Sakuma, Yoshiko; Jannaway, Tracey; Cowan, Alex; Tucker, Joseph D.; Kpokiri, Eneyi Edith; Wu, Dan (2025). Co-creating inclusive sexual health services for middle-aged and older adults, including disabled people, in England: an innovative participatory approach within the field of sexual health. *Sexual Health*. https://doi.org/10.1071/sh25022
 
 **Study design:** Qualitative facilitator evaluation of participatory co-creation.
 
@@ -480,7 +531,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: Community leaders with lived experience partnered with the research team to co-design and co-organise sessions.
 
-### 27. Nendauni, Lutendo (2026). Co-creating writing support: reimagining students as pedagogical partners in a South African writing centre. *Higher Education Research & Development*. https://doi.org/10.1080/07294360.2026.2643245
+### 30. Nendauni, Lutendo (2026). Co-creating writing support: reimagining students as pedagogical partners in a South African writing centre. *Higher Education Research & Development*. https://doi.org/10.1080/07294360.2026.2643245
 
 - Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
 
@@ -498,7 +549,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: Tutors and student co-researchers planned the workshops and facilitated them together.
 
-### 28. Mary Anne Lagmay Tanay; Jo Armes; Catherine Oakley; Lesley Sage; Deb Tanner; Jose Roca; Liz Bryson; Barbara Greenall; Lauren Urwin; Toni Wyatt; Glenn Robert (2022). Co-designing a cancer care intervention: reflections of participants and a doctoral researcher on roles and contributions. *Research Involvement and Engagement*. https://doi.org/10.1186/s40900-022-00373-7
+### 31. Mary Anne Lagmay Tanay; Jo Armes; Catherine Oakley; Lesley Sage; Deb Tanner; Jose Roca; Liz Bryson; Barbara Greenall; Lauren Urwin; Toni Wyatt; Glenn Robert (2022). Co-designing a cancer care intervention: reflections of participants and a doctoral researcher on roles and contributions. *Research Involvement and Engagement*. https://doi.org/10.1186/s40900-022-00373-7
 
 **Study design:** Reflexive qualitative thematic analysis of co-design experiences.
 
@@ -514,7 +565,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: An oncology nurse and doctoral student facilitated all the co-design workshops.
 
-### 29. Patricia Abril-Jiménez; Beatriz Merino-Barbancho; Cecilia Vera-Muñoz; María Teresa Arredondo Waldmeyer (2021). Co-designing a remote rehabilitation tool for Parkinson’s disease: exploratory values and challenges. *BMC Neurology*. https://doi.org/10.1186/s12883-021-02519-8
+### 32. Patricia Abril-Jiménez; Beatriz Merino-Barbancho; Cecilia Vera-Muñoz; María Teresa Arredondo Waldmeyer (2021). Co-designing a remote rehabilitation tool for Parkinson’s disease: exploratory values and challenges. *BMC Neurology*. https://doi.org/10.1186/s12883-021-02519-8
 
 **Study design:** Qualitative co-design sessions with interviews and focus groups.
 
@@ -530,9 +581,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Researcher-guided sessions: The research team guided the discussion in each workshop.
 
-### 30. David Clarke; Karolina Gombert-Waldron; Stephanie Honey; Geoffrey Cloud; Ruth Harris; Alastair Macdonald; Christopher McKevitt; Glenn Robert; Fiona Jones (2021). Co-designing organisational improvements and interventions to increase inpatient activity in four stroke units in England: a mixed-methods process evaluation using normalisation process theory. *BMJ Open*. https://doi.org/10.1136/bmjopen-2020-042723
-
-- Synthesis scope: 3 descriptions are retained and 1 description is excluded under the component assessment rule.
+### 33. David Clarke; Karolina Gombert-Waldron; Stephanie Honey; Geoffrey Cloud; Ruth Harris; Alastair Macdonald; Christopher McKevitt; Glenn Robert; Fiona Jones (2021). Co-designing organisational improvements and interventions to increase inpatient activity in four stroke units in England: a mixed-methods process evaluation using normalisation process theory. *BMJ Open*. https://doi.org/10.1136/bmjopen-2020-042723
 
 **Study design:** Qualitative process evaluation within mixed-methods case comparison.
 
@@ -548,7 +597,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: The Point of Care Foundation led EBCD or AEBCD training attended by members from each stroke team.
 
-### 31. Madison Leggatt; Nicole C. George; Syrine Gamra; Paola Leal; Catherine Paquet; Alayne M. Adams (2025). Co-designing social prescribing pathways: guidance on the use of deliberative dialogues for inclusive implementation. *BMC Primary Care*. https://doi.org/10.1186/s12875-025-03041-3
+### 34. Madison Leggatt; Nicole C. George; Syrine Gamra; Paola Leal; Catherine Paquet; Alayne M. Adams (2025). Co-designing social prescribing pathways: guidance on the use of deliberative dialogues for inclusive implementation. *BMC Primary Care*. https://doi.org/10.1186/s12875-025-03041-3
 
 **Study design:** Qualitative synthesis of participatory activities.
 
@@ -566,7 +615,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Local deliberative dialogues: The facilitator asked breakout-room participants whether anyone wanted to add to or modify each listed barrier.
 
-### 32. James Durl; Jakob Trischler; Timo Dietrich (2017). Co-designing with young consumers – reflections, challenges and benefits. *Young Consumers Insight and Ideas for Responsible Marketers*. https://doi.org/10.1108/yc-08-2017-00725
+### 35. James Durl; Jakob Trischler; Timo Dietrich (2017). Co-designing with young consumers – reflections, challenges and benefits. *Young Consumers Insight and Ideas for Responsible Marketers*. https://doi.org/10.1108/yc-08-2017-00725
 
 - Synthesis scope: 3 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -584,7 +633,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: Research team members observed and facilitated the co-design session.
 
-### 33. Mary Darking; Helen Ayles; Steve Belemu; Paloma Chausa; Francisco J. Gárate; Enrique J. Gómez; Melleh Gondwe; David Lane; Deborah Kaluba-Milimo; Monde Mwamba; Musonda Simwinga; Jennifer Whetham; Jaime H. Vera (2026). Co-producing access to care with young people living in Zambia through digital and vending machine-enabled innovation in sexual and reproductive health: A place-based, human-centred design research approach. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0356398
+### 36. Mary Darking; Helen Ayles; Steve Belemu; Paloma Chausa; Francisco J. Gárate; Enrique J. Gómez; Melleh Gondwe; David Lane; Deborah Kaluba-Milimo; Monde Mwamba; Musonda Simwinga; Jennifer Whetham; Jaime H. Vera (2026). Co-producing access to care with young people living in Zambia through digital and vending machine-enabled innovation in sexual and reproductive health: A place-based, human-centred design research approach. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0356398
 
 **Study design:** Place-based qualitative co-production and design research.
 
@@ -600,7 +649,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Phase One workshops: Youth co-design leads and the research team set out potential pathway components around the workshop space.
 
-### 34. Lynn M. Rose; Fiona Wills; Connie Bourassa-Shaw; Terri L. Butler; Jeanette Griscavage Ennis; Kim Emmons; Patrick Shelby; Meher Antia; Kim Folger Bruce (2017). Collaborative academic medical product development: An 8-year review of commercialization outcomes at the Institute of Translational Health Sciences. *Journal of Clinical and Translational Science*. https://doi.org/10.1017/cts.2017.13
+### 37. Lynn M. Rose; Fiona Wills; Connie Bourassa-Shaw; Terri L. Butler; Jeanette Griscavage Ennis; Kim Emmons; Patrick Shelby; Meher Antia; Kim Folger Bruce (2017). Collaborative academic medical product development: An 8-year review of commercialization outcomes at the Institute of Translational Health Sciences. *Journal of Clinical and Translational Science*. https://doi.org/10.1017/cts.2017.13
 
 **Study design:** Descriptive retrospective interview questionnaire within an institutional program review.
 
@@ -616,7 +665,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — DDAC consultation: The committee supplied scientific and regulatory guidance.
 
-### 35. Hanna Aarnio; Kaiju Kangas; Maria Clavert; Auli Toom (2025). Collaborative assessment in design-based technology education. *International Journal of Child-Computer Interaction*. https://doi.org/10.1016/j.ijcci.2025.100779
+### 38. Hanna Aarnio; Kaiju Kangas; Maria Clavert; Auli Toom (2025). Collaborative assessment in design-based technology education. *International Journal of Child-Computer Interaction*. https://doi.org/10.1016/j.ijcci.2025.100779
 
 **Study design:** Qualitative ethnographic video study.
 
@@ -632,7 +681,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — A teacher–pupil interaction: A teacher helped a pupil choose a background colour for game cards.
 
-### 36. Potari, Despina; Psycharis, Giorgos; Sakonidis, Charalampos; Zachariades, Theodossios (2019). Collaborative Design of a Reform-Oriented Mathematics Curriculum: Contradictions and Boundaries across Teaching, Research, and Policy. *Educational Studies in Mathematics*. https://doi.org/10.1007/s10649-018-9834-3
+### 39. Potari, Despina; Psycharis, Giorgos; Sakonidis, Charalampos; Zachariades, Theodossios (2019). Collaborative Design of a Reform-Oriented Mathematics Curriculum: Contradictions and Boundaries across Teaching, Research, and Policy. *Educational Studies in Mathematics*. https://doi.org/10.1007/s10649-018-9834-3
 
 - Synthesis scope: 2 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -650,9 +699,9 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: The coordinator brought educational policy products to the design team.
 
-### 37. Maria Paasivaara; Casper Lassenius (2014). Communities of practice in a large distributed agile software development organization – Case Ericsson. *Information and Software Technology*. https://doi.org/10.1016/j.infsof.2014.06.008
+### 40. Maria Paasivaara; Casper Lassenius (2014). Communities of practice in a large distributed agile software development organization – Case Ericsson. *Information and Software Technology*. https://doi.org/10.1016/j.infsof.2014.06.008
 
-- Synthesis scope: 1 description is retained and 4 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 4 descriptions are retained and 1 description is excluded under the component assessment rule.
 
 **Study design:** qualitative longitudinal case study.
 
@@ -668,7 +717,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Scrum Master community of practice: Participants in the Scrum Master community of practice discussed team challenges and tried to find solutions together.
 
-### 38. Nathan Davies; Megan Armstrong; Jennifer S. Pigott; Danielle Nimmons; Joy Read; Benjamin Gardner; Bev Maydon; Anette Schrag; Kate Walters (2024). Co‐Design of a Facilitated Self‐Management Toolkit for People With Parkinson's Disease. *Health Expectations*. https://doi.org/10.1111/hex.70104
+### 41. Nathan Davies; Megan Armstrong; Jennifer S. Pigott; Danielle Nimmons; Joy Read; Benjamin Gardner; Bev Maydon; Anette Schrag; Kate Walters (2024). Co‐Design of a Facilitated Self‐Management Toolkit for People With Parkinson's Disease. *Health Expectations*. https://doi.org/10.1111/hex.70104
 
 **Study design:** Iterative toolkit co-design with think-aloud user tests.
 
@@ -684,7 +733,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Think-aloud testing: Users vocalized their thoughts while performing prototype tasks.
 
-### 39. Melody Taba; Julie Ayre; Kirsten McCaffery; Diana Vassilenko; Ivan C. K. Ma; Tara Haynes; Julie Leask; Andrew Wilson; Carissa Bonner (2025). Co‐Designing a Framework for Social Media Health Communication to Young People: A Participatory Research Study. *Health Expectations*. https://doi.org/10.1111/hex.70203
+### 42. Melody Taba; Julie Ayre; Kirsten McCaffery; Diana Vassilenko; Ivan C. K. Ma; Tara Haynes; Julie Leask; Andrew Wilson; Carissa Bonner (2025). Co‐Designing a Framework for Social Media Health Communication to Young People: A Participatory Research Study. *Health Expectations*. https://doi.org/10.1111/hex.70203
 
 **Study design:** Participatory action research with qualitative co-design workshops.
 
@@ -700,7 +749,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Workshop live illustration: Participants gave a professional illustrator feedback on an evolving workshop graphic.
 
-### 40. Kernot, Joclyn; Kiriam, Shoshannah; Seekamp, Sarah; Little, Kate; Hunt, Kellie; Lister, Erin; Maher, Carol; Brinsley, Jacinta (2026). Co‐Designing Wellbeing Initiatives With Rural Adolescents: What Works, What Doesn't, and Why. *Health Promotion Journal of Australia*. https://doi.org/10.1002/hpja.70221
+### 43. Kernot, Joclyn; Kiriam, Shoshannah; Seekamp, Sarah; Little, Kate; Hunt, Kellie; Lister, Erin; Maher, Carol; Brinsley, Jacinta (2026). Co‐Designing Wellbeing Initiatives With Rural Adolescents: What Works, What Doesn't, and Why. *Health Promotion Journal of Australia*. https://doi.org/10.1002/hpja.70221
 
 **Study design:** Qualitative component of participatory mixed methods evaluation.
 
@@ -716,7 +765,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Workshop 1: Facilitators used video to introduce an overview of wellbeing.
 
-### 41. Ian C. Odland; Joseph Borrello; Layla Fattah; Tyree D. Williams; Kevin D. Costa; David Putrino; Brian Nickerson; Holly Oemke; Turner Baker; James McKay; Dov B. Shamir; Juan Quijano; Janice Gabrilove (2025). Design and implementation of a Targeted HealthcaRe InnoVation & Entrepreneurship (THRIVE) fellowship program. *PLOS One*. https://doi.org/10.1371/journal.pone.0328153
+### 44. Ian C. Odland; Joseph Borrello; Layla Fattah; Tyree D. Williams; Kevin D. Costa; David Putrino; Brian Nickerson; Holly Oemke; Turner Baker; James McKay; Dov B. Shamir; Juan Quijano; Janice Gabrilove (2025). Design and implementation of a Targeted HealthcaRe InnoVation & Entrepreneurship (THRIVE) fellowship program. *PLOS One*. https://doi.org/10.1371/journal.pone.0328153
 
 **Study design:** Descriptive post-program questionnaire within a retrospective program evaluation.
 
@@ -732,7 +781,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — THRIVE 2022–2023 fellowship cohort: Faculty mentors supported teams with expertise and prototyping-related synthesis; program mentors helped with project challenges.
 
-### 42. Lee, Kung Jin; Martin, Caitlin Kennedy; Björling, Elin A.; Rubio, Juan; McLean, Ryan; Lee, Jin Ha (2026). Design cookbook card deck in facilitating effective co-design in library contexts. *Journal of Librarianship and Information Science*. https://doi.org/10.1177/09610006241307385
+### 45. Lee, Kung Jin; Martin, Caitlin Kennedy; Björling, Elin A.; Rubio, Juan; McLean, Ryan; Lee, Jin Ha (2026). Design cookbook card deck in facilitating effective co-design in library contexts. *Journal of Librarianship and Information Science*. https://doi.org/10.1177/09610006241307385
 
 - Bibliographic note: the source record lists 2025; the journal year above follows the verified PDF.
 
@@ -750,7 +799,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: A customized card deck supported discussion and programming on teen mental health in the libraries.
 
-### 43. Connor T. Dodd; Marc T. P. Adam; Samantha J. Stewart; Janelle L. Windus; Megan E. Rollo (2024). Design of a Semi-Automated System for Dietary Assessment of Image-Voice Food Records. *IEEE Access*. https://doi.org/10.1109/access.2024.3505199
+### 46. Connor T. Dodd; Marc T. P. Adam; Samantha J. Stewart; Janelle L. Windus; Megan E. Rollo (2024). Design of a Semi-Automated System for Dietary Assessment of Image-Voice Food Records. *IEEE Access*. https://doi.org/10.1109/access.2024.3505199
 
 **Study design:** Design science co-design, formative feedback component.
 
@@ -766,9 +815,29 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — VISIDA CMS co-design: Research dietitians and nutrition stakeholders evaluated prototypes and shared practical input during iterative development and after using the system. Note: Support refers to expert feedback informing system development, not the system assisting dietary-data users.
 
-### 44. Sangiorgi, Daniela (2015). Designing for public sector innovation in the UK: design strategies for paradigm shifts. *foresight*. https://doi.org/10.1108/fs-08-2013-0041
+### 47. Lawson, Hal A.; Anderson-Butcher, Dawn; Petersen, Nancy; Barkdull, Carenlee (2003). Design Teams as Learning Systems for Complex Systems Change: Evaluation Data and Implications for Higher Education. *Journal of Human Behavior in the Social Environment*. https://doi.org/10.1300/j137v07n01_11
 
-- Synthesis scope: 3 descriptions are retained and 4 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
+- Bibliographic note: the PDF title above differs from the source-record title.
+- PDF bibliographic note: The publisher-added cover lists a shorter title; the article title page includes the subtitle shown above.
+
+**Study design:** Qualitative interviews and facilitator action research.
+
+**Setting:**
+
+- Report — Whole reported project: A four-state child-welfare and cross-sector initiative used collaborative design teams.
+
+**Participants:**
+
+- Report — Whole reported project: Twenty-two long-standing design-team members were interviewed, including university facilitators and family, child-welfare and other service-system representatives.
+
+**Support:**
+
+- Report — Whole reported project: Faculty facilitators were assigned to the design teams to help develop and evaluate them.
+
+### 48. Sangiorgi, Daniela (2015). Designing for public sector innovation in the UK: design strategies for paradigm shifts. *foresight*. https://doi.org/10.1108/fs-08-2013-0041
+
+- Synthesis scope: 5 descriptions are retained and 2 descriptions are excluded under the component assessment rule.
 
 **Study design:** qualitative interview based field study.
 
@@ -784,7 +853,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — NHS Experience-Based Design exemplar: In one NHS service-improvement project, a patient and staff video was used in a co-design workshop to identify improvements.
 
-### 45. Kathryn Hymes; Jessica Hammer; Hakan Seyalioglu; Carol Dow-Richards; Deidra Brown; Trish Hambridge; Jill Ventrice; Meguey Baker; Yeonsoo Julian Kim; Tim Hutchings; William S. Evans (2021). Designing Game-Based Rehabilitation Experiences for People with Aphasia. *Proceedings of the ACM on Human-Computer Interaction*. https://doi.org/10.1145/3474697
+### 49. Kathryn Hymes; Jessica Hammer; Hakan Seyalioglu; Carol Dow-Richards; Deidra Brown; Trish Hambridge; Jill Ventrice; Meguey Baker; Yeonsoo Julian Kim; Tim Hutchings; William S. Evans (2021). Designing Game-Based Rehabilitation Experiences for People with Aphasia. *Proceedings of the ACM on Human-Computer Interaction*. https://doi.org/10.1145/3474697
 
 **Study design:** Qualitative participatory game design with interviews and reflective thematic analysis.
 
@@ -800,7 +869,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: Workshop communication support included slowed speech and writing.
 
-### 46. Hill, Jordan R; Ganci, Aaron; Campbell, Noll L; Pickett, Andrew C; Chui, Michelle A; Abebe, Ephrem; Holden, Richard J (2026). Developing mHealth IT for Older Adult Medication Safety: Remote Participatory Co-Design Using the RAPID Method. *JMIR Human Factors*. https://doi.org/10.2196/82366
+### 50. Hill, Jordan R; Ganci, Aaron; Campbell, Noll L; Pickett, Andrew C; Chui, Michelle A; Abebe, Ephrem; Holden, Richard J (2026). Developing mHealth IT for Older Adult Medication Safety: Remote Participatory Co-Design Using the RAPID Method. *JMIR Human Factors*. https://doi.org/10.2196/82366
 
 **Study design:** Qualitative practice-based co-design reflections.
 
@@ -816,7 +885,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: Each session was supported by three to four research-team members, including a lead facilitator.
 
-### 47. Mursyidhan Ariefbillah A.M.; Royana Afwani; Ramaditia Dwiyansaputra; Akhmad Saufi (2024). Development of Android Based Halal Tourism Application For Travelers Using Scrum Method. *Journal of Information System Research (JOSH)*. https://doi.org/10.47065/josh.v5i4.5588
+### 51. Mursyidhan Ariefbillah A.M.; Royana Afwani; Ramaditia Dwiyansaputra; Akhmad Saufi (2024). Development of Android Based Halal Tourism Application For Travelers Using Scrum Method. *Journal of Information System Research (JOSH)*. https://doi.org/10.47065/josh.v5i4.5588
 
 **Study design:** Software project account with sprint reviews and a separate usability survey.
 
@@ -832,7 +901,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Sprint-3 product-owner review: Academics suggested a date-range selection for the order interface.
 
-### 48. Julie M Pike; Courtney M Moore; Lisa G Yazel; Dustin O Lynch; Kathryn M Haberlin-Pittz; Sarah E Wiehe; Tamara S Hannon (2021). Diabetes Prevention in Adolescents: Co-design Study Using Human-Centered Design Methodologies. *JOURNAL OF PARTICIPATORY MEDICINE*. https://doi.org/10.2196/18245
+### 52. Julie M Pike; Courtney M Moore; Lisa G Yazel; Dustin O Lynch; Kathryn M Haberlin-Pittz; Sarah E Wiehe; Tamara S Hannon (2021). Diabetes Prevention in Adolescents: Co-design Study Using Human-Centered Design Methodologies. *JOURNAL OF PARTICIPATORY MEDICINE*. https://doi.org/10.2196/18245
 
 **Study design:** Qualitative formative human-centred design.
 
@@ -848,7 +917,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Drawing activities: Research Jam facilitated the HCD sessions and used drawing activities.
 
-### 49. April Savoy; Himalaya Patel; Umber Shahid; Alexis D Offner; Hardeep Singh; Traber D Giardina; Ashley N D Meyer (2022). Electronic Co-design (ECO-design) Workshop for Increasing Clinician Participation in the Design of Health Services Interventions: Participatory Design Approach. *JMIR Human Factors*. https://doi.org/10.2196/37313
+### 53. April Savoy; Himalaya Patel; Umber Shahid; Alexis D Offner; Hardeep Singh; Traber D Giardina; Ashley N D Meyer (2022). Electronic Co-design (ECO-design) Workshop for Increasing Clinician Participation in the Design of Health Services Interventions: Participatory Design Approach. *JMIR Human Factors*. https://doi.org/10.2196/37313
 
 **Study design:** Participatory design case study of online clinician workshops.
 
@@ -864,7 +933,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: Breakout sessions had experienced facilitators, with another facilitator recording, taking notes and monitoring chat.
 
-### 50. Dr. Warda Gul; Prof. Dr. Mohyuddin Tahir Mahmood; Mishal Hasnain Naqvi (2026). Emotional Resilience and Team Performance in Hybrid Agile Fintech Startups in Punjab, Pakistan. *Social science review archives.*. https://doi.org/10.70670/sra.v4i1.2329
+### 54. Dr. Warda Gul; Prof. Dr. Mohyuddin Tahir Mahmood; Mishal Hasnain Naqvi (2026). Emotional Resilience and Team Performance in Hybrid Agile Fintech Startups in Punjab, Pakistan. *Social science review archives.*. https://doi.org/10.70670/sra.v4i1.2329
 
 - Synthesis scope: 2 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -882,7 +951,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: Leaders used traffic-light polls during stand-ups, with members indicating their state using coloured emojis.
 
-### 51. Fay O'Donoghue; Máire T O'Donnell; Tomás P. Griffin; Eileen Fahy; Elaine Newell; Ann‐Marie Creaven (2025). Enablers and Barriers to an Experience‐Based Co‐Design Process to Develop Service Improvements in Enhanced Community Care in Ireland: A Qualitative Study. *Health Expectations*. https://doi.org/10.1111/hex.70206
+### 55. Fay O'Donoghue; Máire T O'Donnell; Tomás P. Griffin; Eileen Fahy; Elaine Newell; Ann‐Marie Creaven (2025). Enablers and Barriers to an Experience‐Based Co‐Design Process to Develop Service Improvements in Enhanced Community Care in Ireland: A Qualitative Study. *Health Expectations*. https://doi.org/10.1111/hex.70206
 
 - Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
 
@@ -900,7 +969,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: A document helped service users prepare accounts of their care experiences before the first session.
 
-### 52. Bowen, Simon; Sustar, Helena; Wolstenholme, Daniel; Dearden, Andy (2013). Engaging teenagers productively in service design. *International Journal of Child-Computer Interaction*. https://doi.org/10.1016/j.ijcci.2014.02.001
+### 56. Bowen, Simon; Sustar, Helena; Wolstenholme, Daniel; Dearden, Andy (2013). Engaging teenagers productively in service design. *International Journal of Child-Computer Interaction*. https://doi.org/10.1016/j.ijcci.2014.02.001
 
 **Study design:** Qualitative research through design action research case study.
 
@@ -916,9 +985,9 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: Three designers acted as facilitators in a series of workshops.
 
-### 53. Roisin Donnelly; Terry Maguire (2020). Establishing and sustaining national partnerships in professional development and the recognition of open courses in teaching and learning through digital badges. *Australasian Journal of Educational Technology*. https://doi.org/10.14742/ajet.5892
+### 57. Roisin Donnelly; Terry Maguire (2020). Establishing and sustaining national partnerships in professional development and the recognition of open courses in teaching and learning through digital badges. *Australasian Journal of Educational Technology*. https://doi.org/10.14742/ajet.5892
 
-- Synthesis scope: 4 descriptions are retained and 2 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 5 descriptions are retained and 1 description is excluded under the component assessment rule.
 
 **Study design:** Qualitative case study of national course-development partnership.
 
@@ -934,7 +1003,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: The National Forum supported course developers through workshops and an online collaborative space.
 
-### 54. Wakeling, Simon; Garner, Jane; Hider, Philip; Godfrey, Annie; Jamali, Hamid R. (2026). Evaluating the Effectiveness of a Public Library Codesign Workshop Process. *Journal of the Australian Library and Information Association*. https://doi.org/10.1080/24750158.2025.2540229
+### 58. Wakeling, Simon; Garner, Jane; Hider, Philip; Godfrey, Annie; Jamali, Hamid R. (2026). Evaluating the Effectiveness of a Public Library Codesign Workshop Process. *Journal of the Australian Library and Information Association*. https://doi.org/10.1080/24750158.2025.2540229
 
 - Bibliographic note: the source record lists 2025; the journal year above follows the verified PDF.
 
@@ -954,9 +1023,27 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Library One codesign workshops: A facilitator prompted the community group to move its plan into the library space to help visualisation.
 
-### 55. Vermeulen, Joan; Verwey, Renée; Hochstenbach, Laura MJ; van der Weegen, Sanne; Man, Yan Ping; de Witte, Luc P (2014). Experiences of Multidisciplinary Development Team Members During User-Centered Design of Telecare Products and Services: A Qualitative Study. *Journal of Medical Internet Research*. https://doi.org/10.2196/jmir.3195
+### 59. Hatcher, Gillian; Ion, William; Maclachlan, Ross; Marlow, Marion; Simpson, Barbara; Wodehouse, Andrew (2018). Evolving improvised ideation from humour constructs: A new method for collaborative divergence. *Creativity and Innovation Management*. https://doi.org/10.1111/caim.12256
 
-- Synthesis scope: 3 descriptions are retained and 3 descriptions are excluded under the component assessment rule.
+**Study design:** Sequential workshops method development; Workshop based action research qualitative component.
+
+**Setting:**
+
+- Case — Design improv workshop 4: The fourth workshop used a small meeting room with seating.
+- Report — Whole report: A series of workshops explored and developed humour-based approaches to design ideation.
+
+**Participants:**
+
+- Case — Design improv workshop 4: Four product design undergraduates participated in workshop 4.
+- Report — Whole report: Workshop participants included students, professional humourists and engineering practitioners.
+
+**Support:**
+
+- Case — Design improv workshop 4: From workshop 4, the facilitator took responsibility for switching between Yes And and If Then.
+
+### 60. Vermeulen, Joan; Verwey, Renée; Hochstenbach, Laura MJ; van der Weegen, Sanne; Man, Yan Ping; de Witte, Luc P (2014). Experiences of Multidisciplinary Development Team Members During User-Centered Design of Telecare Products and Services: A Qualitative Study. *Journal of Medical Internet Research*. https://doi.org/10.2196/jmir.3195
+
+- Synthesis scope: 4 descriptions are retained and 1 description is excluded under the component assessment rule. A further 1 account was ineligible for extraction because the report did not connect a support practice and outcome at the level of the account.
 
 **Study design:** Qualitative interview study across four development teams.
 
@@ -974,7 +1061,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Four telecare research and development projects: Researchers visited team members at home or work to provide information or updates.
 
-### 56. Wheeler, Bella; Williams, Oli; Meakin, Becki; Chambers, Eleni; Beresford, Peter; O’Brien, Sarah; Robert, Glenn (2024). Exploring Elinor Ostrom's principles for collaborative group working within a user-led project: lessons from a collaboration between researchers and a user-led organisation. *Research Involvement and Engagement*. https://doi.org/10.1186/s40900-024-00548-4
+### 61. Wheeler, Bella; Williams, Oli; Meakin, Becki; Chambers, Eleni; Beresford, Peter; O’Brien, Sarah; Robert, Glenn (2024). Exploring Elinor Ostrom's principles for collaborative group working within a user-led project: lessons from a collaboration between researchers and a user-led organisation. *Research Involvement and Engagement*. https://doi.org/10.1186/s40900-024-00548-4
 
 **Study design:** Participatory observation interviews and joint reflection.
 
@@ -992,7 +1079,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Inclusive Involvement Movement project: Group members used Principle 2 to consider payment and reward for the mentor role.
 
-### 57. Víctor Alonso-Prieto; Yannis Dimitriadis; Sara Lorena Villagrá-Sobrino; Alejandro Ortega-Arranz; Paraskevi Topali; Alejandra Martínez-Monés (2025). Exploring How Teacher Agency Unfolds Within the Co-design of a Smart Learning Environment-Supported Learning Activity: A Case Study. *Journal of Information Technology Education Research*. https://doi.org/10.28945/5615
+### 62. Víctor Alonso-Prieto; Yannis Dimitriadis; Sara Lorena Villagrá-Sobrino; Alejandro Ortega-Arranz; Paraskevi Topali; Alejandra Martínez-Monés (2025). Exploring How Teacher Agency Unfolds Within the Co-design of a Smart Learning Environment-Supported Learning Activity: A Case Study. *Journal of Information Technology Education Research*. https://doi.org/10.28945/5615
 
 **Study design:** Qualitative interpretive single case component with interviews and observed co-design.
 
@@ -1010,7 +1097,28 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — SCARLETT-supported course activity: A beta-testing session familiarised the teacher with the system interface and dashboard.
 
-### 58. Saliba‐Gustafsson, Erika A.; Neufeld, Nicole S. Rodriguez; Hanson, Claudia; Chipeta, Effie Kondwani; Alvesson, Helle Mølsted (2026). Facilitators’ experiences of co-designing an intrapartum care intervention in four sub-Saharan African countries: a qualitative study. *BMJ Open*. https://doi.org/10.1136/bmjopen-2025-109931
+### 63. Backåberg, Sofia; Strandberg, Susanna; Freeman, Georgina; Katz, Larry; Rafiei Milajerdi, Homa; Wylant, Barry; Oehlberg, Lora; Ekstedt, Mirjam (2025). Facilitating co-design among older adults in a digital setting: methodological challenges and opportunities. *CoDesign*. https://doi.org/10.1080/15710882.2024.2372595
+
+- Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
+- Bibliographic note: the source record lists 2024; the journal year above follows the verified PDF.
+
+**Study design:** Qualitative methodological case reflection on co-design workshops.
+
+**Setting:**
+
+- Case — Swedish remote co-design cohort: Five online workshops were conducted with the Swedish cohort.
+- Report — Whole report: Four online workshops were held with a Canadian cohort and five with a Swedish cohort.
+
+**Participants:**
+
+- Case — Swedish remote co-design cohort: Each cohort included six older adults organised in three pairs.
+- Report — Whole report: Two cohorts of older co-designers were recruited, one in Canada and one in Sweden; each comprised six people in three pairs.
+
+**Support:**
+
+- Case — Swedish remote co-design cohort: In the first Swedish workshop, a live mind map was visible after the break and at the end.
+
+### 64. Saliba‐Gustafsson, Erika A.; Neufeld, Nicole S. Rodriguez; Hanson, Claudia; Chipeta, Effie Kondwani; Alvesson, Helle Mølsted (2026). Facilitators’ experiences of co-designing an intrapartum care intervention in four sub-Saharan African countries: a qualitative study. *BMJ Open*. https://doi.org/10.1136/bmjopen-2025-109931
 
 **Study design:** qualitative interview study using reflexive thematic analysis.
 
@@ -1028,9 +1136,30 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — ALERT hospital co-design project: Facilitators shared interview findings and workshop discussions between the provider and parent groups.
 
-### 59. Støre-Valen, Marit (2021). FM and clinical employees' involvement in the design of eight Norwegian hospital projects. *Facilities*. https://doi.org/10.1108/f-06-2020-0076
+### 65. Gilbuena, Debra M.; Sherrett, Benjamin U.; Gummer, Edith S.; Champagne, Audrey B.; Koretsky, Milo D. (2015). Feedback on Professional Skills as Enculturation into Communities of Practice. *Journal of Engineering Education*. https://doi.org/10.1002/jee.20061
 
 - Synthesis scope: 2 descriptions are retained and 2 descriptions are excluded under the component assessment rule.
+- Bibliographic note: the source record lists 2014; the journal year above follows the verified PDF.
+
+**Study design:** Qualitative ethnographic discourse analysis.
+
+**Setting:**
+
+- Case — Team B in the Virtual CVD project: Students worked on a virtual semiconductor process development project.
+- Report — Whole report: The Virtual CVD project asked student teams to optimise an industrial-scale reactor for manufacturing.
+
+**Participants:**
+
+- Case — Team B in the Virtual CVD project: Team B was one of four teams with three students each.
+- Report — Whole report: Four teams of three students each participated in the study.
+
+**Support:**
+
+- Case — Team B in the Virtual CVD project: The coach guided Team B with questions about confidence in its calculations.
+
+### 66. Støre-Valen, Marit (2021). FM and clinical employees' involvement in the design of eight Norwegian hospital projects. *Facilities*. https://doi.org/10.1108/f-06-2020-0076
+
+- Synthesis scope: 3 descriptions are retained and 1 description is excluded under the component assessment rule.
 
 **Study design:** qualitative multiple case study.
 
@@ -1048,9 +1177,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — SNR project technical-solution meeting: A half-day meeting was arranged and travel costs offered for operations and maintenance staff.
 
-### 60. Huizinga, Tjark; Handelzalts, Adam; Nieveen, Nienke; Voogt, Joke (2014). Fostering teachers' design expertise in teacher design teams: conducive design and support activities. *The Curriculum Journal*. https://doi.org/10.1080/09585176.2014.990395
-
-- Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
+### 67. Huizinga, Tjark; Handelzalts, Adam; Nieveen, Nienke; Voogt, Joke (2014). Fostering teachers' design expertise in teacher design teams: conducive design and support activities. *The Curriculum Journal*. https://doi.org/10.1080/09585176.2014.990395
 
 **Study design:** Qualitative multiple case study.
 
@@ -1068,7 +1195,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Plato teacher design team: Jill provided just-in-time support aligned with the team’s design work and expressed needs.
 
-### 61. Grass, Anastasia; Backmann, Julia; Hoegl, Martin (2020). From Empowerment Dynamics to Team Adaptability: Exploring and Conceptualizing the Continuous Agile Team Innovation Process. *Journal of Product Innovation Management*. https://doi.org/10.1111/jpim.12525
+### 68. Grass, Anastasia; Backmann, Julia; Hoegl, Martin (2020). From Empowerment Dynamics to Team Adaptability: Exploring and Conceptualizing the Continuous Agile Team Innovation Process. *Journal of Product Innovation Management*. https://doi.org/10.1111/jpim.12525
 
 - Synthesis scope: 8 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -1088,7 +1215,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Team described by interviewee 18: The Scrum Master kept trivialities away from the team.
 
-### 62. Geraldine O'Callaghan; Martin Fahy; Patricia Hall; Deirdre McCartan; Peter Langhorne; Rose Galvin; Frances Horgan (2024). From Hospital to Home: Applying a Co‐Design Approach to Determine the Key Components of an Intervention to Support Transition‐To‐Home After Stroke. *Health Expectations*. https://doi.org/10.1111/hex.70040
+### 69. Geraldine O'Callaghan; Martin Fahy; Patricia Hall; Deirdre McCartan; Peter Langhorne; Rose Galvin; Frances Horgan (2024). From Hospital to Home: Applying a Co‐Design Approach to Determine the Key Components of an Intervention to Support Transition‐To‐Home After Stroke. *Health Expectations*. https://doi.org/10.1111/hex.70040
 
 **Study design:** Facilitated co-design workshop and collective prioritisation.
 
@@ -1104,7 +1231,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Three co-design workshops as reported: Researchers and a stroke champion facilitated workshops, using multi-stakeholder subgroups and a structured process to consolidate priorities.
 
-### 63. Andreas Kornmaaler Hansen; Linda Nhu Laursen (2026). From waste materials to product design through micro industrial symbiosis. *Discover Sustainability*. https://doi.org/10.1007/s43621-026-04361-9
+### 70. Andreas Kornmaaler Hansen; Linda Nhu Laursen (2026). From waste materials to product design through micro industrial symbiosis. *Discover Sustainability*. https://doi.org/10.1007/s43621-026-04361-9
 
 - Synthesis scope: 18 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -1124,9 +1251,9 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — ReshapeWaste design field experiments: University facilitators paired manufacturing companies with compatible designers.
 
-### 64. Przybyłek, Adam; Albecka, Marta; Springer, Olga; Kowalski, Wojciech (2022). Game-based Sprint retrospectives: multiple action research. *Empirical Software Engineering*. https://doi.org/10.1007/s10664-021-10043-z
+### 71. Przybyłek, Adam; Albecka, Marta; Springer, Olga; Kowalski, Wojciech (2022). Game-based Sprint retrospectives: multiple action research. *Empirical Software Engineering*. https://doi.org/10.1007/s10664-021-10043-z
 
-- Synthesis scope: 2 descriptions are retained and 4 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 5 descriptions are retained and 1 description is excluded under the component assessment rule.
 - Bibliographic note: the source record lists 2021; the journal year above follows the verified PDF.
 
 **Study design:** Multiple action research qualitative component.
@@ -1145,7 +1272,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — OKE_A software team: Two games were deployed in OKE_A.
 
-### 65. Gren, Lucas; Torkar, Richard; Feldt, Robert (2016). Group development and group maturity when building agile teams: A qualitative and quantitative investigation at eight large companies. *Journal of Systems and Software*. https://doi.org/10.1016/j.jss.2016.11.024
+### 72. Gren, Lucas; Torkar, Richard; Feldt, Robert (2016). Group development and group maturity when building agile teams: A qualitative and quantitative investigation at eight large companies. *Journal of Systems and Software*. https://doi.org/10.1016/j.jss.2016.11.024
 
 **Study design:** Analytical cross-sectional survey component of mixed methods study; Qualitative interview component of mixed-methods study.
 
@@ -1161,7 +1288,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Company F: At Company F, agile start-up squads sometimes facilitated stand-ups, iteration planning and retrospectives.
 
-### 66. Lee, Eun Ah; Gans, Nicholas; Grohman, Magdalena; Tacca, Marco; Brown, Matthew J. (2020). Guiding Engineering Student Teams’ Ethics Discussions with Peer Advising. *Science and Engineering Ethics*. https://doi.org/10.1007/s11948-020-00212-6
+### 73. Lee, Eun Ah; Gans, Nicholas; Grohman, Magdalena; Tacca, Marco; Brown, Matthew J. (2020). Guiding Engineering Student Teams’ Ethics Discussions with Peer Advising. *Science and Engineering Ethics*. https://doi.org/10.1007/s11948-020-00212-6
 
 - Synthesis scope: 2 descriptions are retained and 3 descriptions are excluded under the component assessment rule.
 
@@ -1179,9 +1306,9 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — TAR design team: Ethics advisors asked about how an emergency shutdown would be handled. We excluded the TAR description from the synthesis. The two retained descriptions concerned separate teams designing a motorcycle helmet display and an electric toy sword.
 
-### 67. Michele V. Manuel; Ann McKenna; Gregory B. Olson (2008). Hierarchical model for coaching technical design teams. *International Journal of Engineering Education*. [DOI not recorded]
+### 74. Michele V. Manuel; Ann McKenna; Gregory B. Olson (2008). Hierarchical model for coaching technical design teams. *International Journal of Engineering Education*. [DOI not recorded]
 
-- Synthesis scope: 2 descriptions are retained and 2 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 2 descriptions are retained and 1 description is excluded under the component assessment rule.
 
 **Study design:** Qualitative preliminary interview study.
 
@@ -1197,7 +1324,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Undergraduate student account: A student reported that mentors helped the team work out the project goal.
 
-### 68. Klünder, Jil; Trommer, Felix; Prenner, Nils (2022). How agile coaches create an agile mindset in development teams: Insights from an interview study. *Journal of Software Evolution and Process*. https://doi.org/10.1002/smr.2491
+### 75. Klünder, Jil; Trommer, Felix; Prenner, Nils (2022). How agile coaches create an agile mindset in development teams: Insights from an interview study. *Journal of Software Evolution and Process*. https://doi.org/10.1002/smr.2491
 
 **Study design:** Qualitative exploratory coach interview study.
 
@@ -1213,7 +1340,23 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: Interviewees reported using agile simulations.
 
-### 69. Jeana M. Holt; AkkeNeel Talsma; Murad H. Taani; Heidi L. Bertram; Ilya Avdeev (2026). Human-Centered Design in Occupational Therapy Education: A Pragmatic Teaching Strategy. *Occupational Therapy In Health Care*. https://doi.org/10.1080/07380577.2026.2702546
+### 76. Kude, Thomas; Mithas, Sunil; Schmidt, Christoph T.; Heinzl, Armin (2019). How Pair Programming Influences Team Performance: The Role of Backup Behavior, Shared Mental Models, and Task Novelty. *Information Systems Research*. https://doi.org/10.1287/isre.2019.0856
+
+**Study design:** Analytical cross-sectional team survey.
+
+**Setting:**
+
+- Report: Software development teams at Alpha.
+
+**Participants:**
+
+- Report: Data came from 377 software developers and Scrum Masters and Product Owners of 62 teams.
+
+**Support:**
+
+- Report: For three weeks, specialists coached the teams in the setting where they normally worked.
+
+### 77. Jeana M. Holt; AkkeNeel Talsma; Murad H. Taani; Heidi L. Bertram; Ilya Avdeev (2026). Human-Centered Design in Occupational Therapy Education: A Pragmatic Teaching Strategy. *Occupational Therapy In Health Care*. https://doi.org/10.1080/07380577.2026.2702546
 
 - PDF bibliographic note: Published online on 11 July 2026; issue publication year is not established in the PDF.
 
@@ -1231,9 +1374,27 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Occupational therapy HCD workshops: Facilitators provided design teams with a prompt and introduced the Mission Model Canvas.
 
-### 70. Peter Scalia; Farhan Ahmad; Danielle Schubbe; Rachel Forcino; Marie-Anne Durand; Paul James Barr; Glyn Elwyn (2021). Integrating Option Grid Patient Decision Aids in the Epic Electronic Health Record: Case Study at 5 Health Systems. *Journal of Medical Internet Research*. https://doi.org/10.2196/22766
+### 78. Lam, Chi Yan; Shulha, Lyn M. (2015). Insights on Using Developmental Evaluation for Innovating: A Case Study on the Cocreation of an Innovative Program. *American Journal of Evaluation*. https://doi.org/10.1177/1098214014542100
 
-- Synthesis scope: 2 descriptions are retained and 2 descriptions are excluded under the component assessment rule. A further 1 account was ineligible for extraction because the report did not connect a support practice and outcome at the level of the account.
+- Two source records identify the same report; the 2015 full title and year above follow the journal PDF. The other record uses a shortened title and 2014.
+
+**Study design:** Qualitative developmental evaluation case study.
+
+**Setting:**
+
+- Report: An educational program developed from conceptualization to pilot implementation.
+
+**Participants:**
+
+- Report: Clients and a developmental evaluator co-created the program.
+
+**Support:**
+
+- Case — Social media tinkering session: The evaluator explained and demonstrated social media and led practice using the technology.
+
+### 79. Peter Scalia; Farhan Ahmad; Danielle Schubbe; Rachel Forcino; Marie-Anne Durand; Paul James Barr; Glyn Elwyn (2021). Integrating Option Grid Patient Decision Aids in the Epic Electronic Health Record: Case Study at 5 Health Systems. *Journal of Medical Internet Research*. https://doi.org/10.2196/22766
+
+- Synthesis scope: 3 descriptions are retained and 1 description is excluded under the component assessment rule. A further 1 account was ineligible for extraction because the report did not connect a support practice and outcome at the level of the account.
 
 **Study design:** Qualitative exploratory multi-site case study.
 
@@ -1249,9 +1410,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: The study team's Epic technologist shared a build guide they had developed with each institution.
 
-### 71. Gestwicki, Paul; McNely, Brian (2016). Interdisciplinary Projects in the Academic Studio. *ACM Transactions on Computing Education*. https://doi.org/10.1145/2732157
-
-- Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
+### 80. Gestwicki, Paul; McNely, Brian (2016). Interdisciplinary Projects in the Academic Studio. *ACM Transactions on Computing Education*. https://doi.org/10.1145/2732157
 
 **Study design:** Design-based research using ethnography and case studies.
 
@@ -1267,7 +1426,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — 2013 studio: In the 2013 studio, a composer and programmer used pair programming to incorporate music into the game.
 
-### 72. Kyza, Eleni A.; Agesilaou, Andria (2022). Investigating the Processes of Teacher and Researcher Empowerment and Learning in Co-design Settings. *Cognition and Instruction*. https://doi.org/10.1080/07370008.2021.2010213
+### 81. Kyza, Eleni A.; Agesilaou, Andria (2022). Investigating the Processes of Teacher and Researcher Empowerment and Learning in Co-design Settings. *Cognition and Instruction*. https://doi.org/10.1080/07370008.2021.2010213
 
 **Study design:** Qualitative instrumental case study component.
 
@@ -1284,7 +1443,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Focal co-design team: The researcher encouraged other teachers to share when only two were contributing.
 
-### 73. Matuk, Camillia; Hurwich, Talia; Prosperi, Jonathan; Ezer, Yael (2020). Iterations on a Transmedia Game Design Experience for Youth’s Autonomous, Collaborative Learning. *International Journal of Designs for Learning*. https://doi.org/10.14434/ijdl.v11i1.24911
+### 82. Matuk, Camillia; Hurwich, Talia; Prosperi, Jonathan; Ezer, Yael (2020). Iterations on a Transmedia Game Design Experience for Youth’s Autonomous, Collaborative Learning. *International Journal of Designs for Learning*. https://doi.org/10.14434/ijdl.v11i1.24911
 
 - Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
 
@@ -1302,9 +1461,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — First workshop iteration: In the first iteration, facilitators guided student teams through brainstorming, prototyping, playtesting, and refinement.
 
-### 74. Irene J.M. Muller-Schoof; Marjolein E. A. Verbiest; Miranda Snoeren; Katrien G. Luijkx (2023). Lessons Learned From Co-Designing Educational Programs for Student and Practicing Healthcare Professionals in Nursing Homes: A Participatory Qualitative Study. *Journal of Participatory Research Methods*. https://doi.org/10.35844/001c.57529
-
-- Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
+### 83. Irene J.M. Muller-Schoof; Marjolein E. A. Verbiest; Miranda Snoeren; Katrien G. Luijkx (2023). Lessons Learned From Co-Designing Educational Programs for Student and Practicing Healthcare Professionals in Nursing Homes: A Participatory Qualitative Study. *Journal of Participatory Research Methods*. https://doi.org/10.35844/001c.57529
 
 **Study design:** participatory qualitative multiple-case descriptive study.
 
@@ -1320,7 +1477,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: The facilitator scheduled monthly meetings and prepared minutes.
 
-### 75. Paretti, Marie; Layton, Richard; Laguette, Stephen; Speegle, Greg (2011). Managing and Mentoring Capstone Design Teams: Considerations and Practices for Faculty. *International journal of engineering education*. [DOI not recorded]
+### 84. Paretti, Marie; Layton, Richard; Laguette, Stephen; Speegle, Greg (2011). Managing and Mentoring Capstone Design Teams: Considerations and Practices for Faculty. *International journal of engineering education*. [DOI not recorded]
 
 - Bibliographic note: the PDF title above differs from the source-record title.
 
@@ -1338,9 +1495,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Faculty accounts of team formation: Some faculty reported allowing students to select their own teams, sometimes subject to requirements for a mix of skills and roles.
 
-### 76. Goffin, Keith; Koners, Ursula; Baxter, David; Van Der Hoven, Chris (2010). Managing Lessons Learned and Tacit Knowledge in New Product Development. *Research-Technology Management*. https://doi.org/10.1080/08956308.2010.11657639
-
-- Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
+### 85. Goffin, Keith; Koners, Ursula; Baxter, David; Van Der Hoven, Chris (2010). Managing Lessons Learned and Tacit Knowledge in New Product Development. *Research-Technology Management*. https://doi.org/10.1080/08956308.2010.11657639
 
 **Study design:** Qualitative multiple case study.
 
@@ -1356,7 +1511,25 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — AppliancesCo: At AppliancesCo, senior managers encouraged reflection and attended post-project reviews.
 
-### 77. Kadenic, Maja Due; Koumaditis, Konstantinos; Junker-Jensen, Louis (2023). Mastering scrum with a focus on team maturity and key components of scrum. *Information and Software Technology*. https://doi.org/10.1016/j.infsof.2022.107079
+### 86. Federico P. Zasa; Andrea Patrucco; Elena Pellizzoni (2021). Managing the Hybrid Organization: How Can Agile and Traditional Project Management Coexist?. *Research-Technology Management*. https://doi.org/10.1080/08956308.2021.1843331
+
+- Synthesis scope: 3 descriptions are retained and 2 descriptions are excluded under the component assessment rule.
+
+**Study design:** Qualitative exploratory coach interview study.
+
+**Setting:**
+
+- Report — Whole reported project: The study investigated agile implementation in non-software industries.
+
+**Participants:**
+
+- Report — Whole reported project: Eight Agile coaches were interviewed.
+
+**Support:**
+
+- Case — One anonymised company described by a coach: A coach described holding a self-evaluation workshop in which teams assessed their knowledge.
+
+### 87. Kadenic, Maja Due; Koumaditis, Konstantinos; Junker-Jensen, Louis (2023). Mastering scrum with a focus on team maturity and key components of scrum. *Information and Software Technology*. https://doi.org/10.1016/j.infsof.2022.107079
 
 - Bibliographic note: the source record lists 2022; the journal year above follows the verified PDF.
 
@@ -1374,7 +1547,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: Most respondents had received Scrum training through formats including company workshops and courses.
 
-### 78. Anne Honey; Gemma Smart; Helen Glover; Naseem Ahmadpour; Yidan Cao; Justin Scanlan; Andrew Povolny; Asha Zappa; Grenville Rose; Lorraine Smith; Mark Orr; Fadzi Marasha; Nicola Hancock (2026). Maximising the ‘co’ in co-design through facilitator actions: co-designers’ perspectives on what makes their participation in co-design meaningful. *BMC Health Services Research*. https://doi.org/10.1186/s12913-026-15335-y
+### 88. Anne Honey; Gemma Smart; Helen Glover; Naseem Ahmadpour; Yidan Cao; Justin Scanlan; Andrew Povolny; Asha Zappa; Grenville Rose; Lorraine Smith; Mark Orr; Fadzi Marasha; Nicola Hancock (2026). Maximising the ‘co’ in co-design through facilitator actions: co-designers’ perspectives on what makes their participation in co-design meaningful. *BMC Health Services Research*. https://doi.org/10.1186/s12913-026-15335-y
 
 - Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
 
@@ -1392,7 +1565,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: After an initial information gap was identified, project information was provided at the start of the second lab.
 
-### 79. Aurelia Engelsberger; Jillian Cavanagh; Timothy Bartram; Beni Halvorsen (2023). Maximizing team development for open innovation in digital product development: the role of collaborative HRM and relational leadership. *Personnel Review*. https://doi.org/10.1108/pr-09-2022-0657
+### 89. Aurelia Engelsberger; Jillian Cavanagh; Timothy Bartram; Beni Halvorsen (2023). Maximizing team development for open innovation in digital product development: the role of collaborative HRM and relational leadership. *Personnel Review*. https://doi.org/10.1108/pr-09-2022-0657
 
 **Study design:** Qualitative longitudinal case study.
 
@@ -1408,7 +1581,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: An external knowledge-exchange partner described training people at the organization to use the partner’s software.
 
-### 80. Alicia Fernandez-Fernandez; Walter Lee Murfee; Jeffrey A. LaMack; Teresa A. Murray (2023). Mentoring for INnovative Design Solutions (MINDS): Key Design Considerations and Collaborative Teamwork across Universities for Clinical Translation. *Biomedical Engineering Education*. https://doi.org/10.1007/s43683-022-00090-3
+### 90. Alicia Fernandez-Fernandez; Walter Lee Murfee; Jeffrey A. LaMack; Teresa A. Murray (2023). Mentoring for INnovative Design Solutions (MINDS): Key Design Considerations and Collaborative Teamwork across Universities for Clinical Translation. *Biomedical Engineering Education*. https://doi.org/10.1007/s43683-022-00090-3
 
 - PDF bibliographic note: The journal issue is dated July 2023; the article was published online on 28 November 2022.
 - Bibliographic note: the source record lists 2022; the journal year above follows the verified PDF.
@@ -1428,7 +1601,25 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Presentation feedback: Mentors gave a student feedback about their presentation.
 
-### 81. Katherine Kulyk; Caitlyn Cater; Edward Quine; Kyra (Alecx) Motus; Erin Ozarko; Danielle Robitaille; Sophie Offen; Jung-In Choi; David Wood (2026). Operationalising the i-PARiHS framework through iterative PDSA cycles to redesign a transcatheter aortic valve implantation program: a theory-driven implementation study. *Implementation Science Communications*. https://doi.org/10.1186/s43058-026-01118-3
+### 91. Signe Pedersen; Søsser Brodersen (2023). Navigating co-design of actor-networks. *International Journal of Healthcare Technology and Management*. [DOI candidates unresolved]
+
+- The two source records give DOI candidates https://doi.org/10.1504/ijhtm.2023.10056910 and https://doi.org/10.1504/ijhtm.2023.131516. Their relationship and the DOI to use for the journal report remain unconfirmed.
+
+**Study design:** qualitative retrospective case study.
+
+**Setting:**
+
+- Report — Whole reported project: A pharmaceutical company explored insulin accessibility for people with diabetes in India.
+
+**Participants:**
+
+- Report — Whole reported project: People with diabetes participated in discussions about the design.
+
+**Support:**
+
+- Report — Whole reported project: Cards were used in discussions with people with diabetes.
+
+### 92. Katherine Kulyk; Caitlyn Cater; Edward Quine; Kyra (Alecx) Motus; Erin Ozarko; Danielle Robitaille; Sophie Offen; Jung-In Choi; David Wood (2026). Operationalising the i-PARiHS framework through iterative PDSA cycles to redesign a transcatheter aortic valve implantation program: a theory-driven implementation study. *Implementation Science Communications*. https://doi.org/10.1186/s43058-026-01118-3
 
 **Study design:** Framework-informed qualitative process evaluation.
 
@@ -1444,7 +1635,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: Facilitating stakeholders supported program staff through education, iterative workflow redesign, audit and feedback, and team huddles.
 
-### 82. Juliette Brun; Pascal Le Masson; Benoit Weil (2019). Out of the picture? How incompatible knowledge and distant visual stimuli may foster idea generation. *Creat Innov Manag.*. https://doi.org/10.1111/caim.12311
+### 93. Juliette Brun; Pascal Le Masson; Benoit Weil (2019). Out of the picture? How incompatible knowledge and distant visual stimuli may foster idea generation. *Creat Innov Manag.*. https://doi.org/10.1111/caim.12311
 
 **Study design:** Qualitative case study of a facilitated idea-generation session.
 
@@ -1460,9 +1651,9 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Picture-based idea generation: A freelance designer facilitated a preparatory meeting using a deck of pictures as prompts for brainstorming.
 
-### 83. Rees Lewis, Daniel G.; Easterday, Matthew W.; Harburg, Emily; Gerber, Elizabeth M.; Riesbeck, Christopher K. (2018). Overcoming barriers between volunteer professionals advising project‐based learning teams with regulation tools. *British Journal of Educational Technology*. https://doi.org/10.1111/bjet.12550
+### 94. Rees Lewis, Daniel G.; Easterday, Matthew W.; Harburg, Emily; Gerber, Elizabeth M.; Riesbeck, Christopher K. (2018). Overcoming barriers between volunteer professionals advising project‐based learning teams with regulation tools. *British Journal of Educational Technology*. https://doi.org/10.1111/bjet.12550
 
-- Synthesis scope: 1 description is retained and 2 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 2 descriptions are retained and 1 description is excluded under the component assessment rule.
 - PDF bibliographic note: The checked PDF displays 2017 and placeholder volume and issue numbers; its relationship to the linked-item 2018 date remains unconfirmed.
 - Bibliographic note: The source record lists 2017; the relationship between versions remains unconfirmed.
 
@@ -1480,7 +1671,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: A facilitator taught teams a weekly goal-setting script used with the StandUp feed.
 
-### 84. Wojciechowski, Lauren; Woubishet Teklu, Emnet; Cheruiyot, Nelson; Gebremeskel, Ruth; Otieno, Christine; Kramer, Julia (2026). Participant satisfaction with workshops to co-design family planning interventions in Ethiopia and Kenya. *CoDesign*. https://doi.org/10.1080/15710882.2026.2711792
+### 95. Wojciechowski, Lauren; Woubishet Teklu, Emnet; Cheruiyot, Nelson; Gebremeskel, Ruth; Otieno, Christine; Kramer, Julia (2026). Participant satisfaction with workshops to co-design family planning interventions in Ethiopia and Kenya. *CoDesign*. https://doi.org/10.1080/15710882.2026.2711792
 
 - Synthesis scope: 5 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -1498,7 +1689,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — Whole reported project: On-site daycare was available for participants’ children when needed.
 
-### 85. Jonathan Steinke; Berta Ortiz-Crespo; Jacob van Etten; Anna Müller (2021). Participatory design of digital innovation in agricultural research-for-development: insights from practice. *Agricultural Systems*. https://doi.org/10.1016/j.agsy.2021.103313
+### 96. Jonathan Steinke; Berta Ortiz-Crespo; Jacob van Etten; Anna Müller (2021). Participatory design of digital innovation in agricultural research-for-development: insights from practice. *Agricultural Systems*. https://doi.org/10.1016/j.agsy.2021.103313
 
 - Synthesis scope: 1 description is retained and 4 descriptions are excluded under the component assessment rule.
 
@@ -1517,7 +1708,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Seed Information Exchange Platform: The team created eleven personas in a workshop to bring different user perspectives into prototyping.
 
-### 86. Jacki Liddle; Peter Worthy; Dennis Frost; Eileen Taylor; Dubhglas Taylor (2022). Partnering with people living with dementia and care partners in technology research and design: Reflections and recommendations. *Australian Occupational Therapy Journal*. https://doi.org/10.1111/1440-1630.12843
+### 97. Jacki Liddle; Peter Worthy; Dennis Frost; Eileen Taylor; Dubhglas Taylor (2022). Partnering with people living with dementia and care partners in technology research and design: Reflections and recommendations. *Australian Occupational Therapy Journal*. https://doi.org/10.1111/1440-1630.12843
 
 - Synthesis scope: 2 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -1537,9 +1728,9 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Florence Project: People were asked what accessibility supports they required.
 
-### 87. Farr, Michelle (2018). Power dynamics and collaborative mechanisms in co-production and co-design processes. *Critical Social Policy*. https://doi.org/10.1177/0261018317747444
+### 98. Farr, Michelle (2018). Power dynamics and collaborative mechanisms in co-production and co-design processes. *Critical Social Policy*. https://doi.org/10.1177/0261018317747444
 
-- Synthesis scope: 2 descriptions are retained and 2 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 3 descriptions are retained and 1 description is excluded under the component assessment rule.
 - PDF bibliographic note: The checked PDF displays a 2017 copyright date and pages 1–22 without an issue; its relationship to the linked-item 2018 date remains unconfirmed.
 - Bibliographic note: The source record lists 2017; the relationship between versions remains unconfirmed.
 
@@ -1559,7 +1750,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — NHS breast cancer services: Facilitators helped create space for co-design groups to identify shared goals and means of achieving them.
 
-### 88. Miller, Luke; Shanley, Dianne C.; Page, Marjad; Webster, Heidi; Liu, Wei; Reid, Natasha; Shelton, Doug; West, Karen; Marshall, Joan; Hawkins, Erinn (2022). Preventing Drift through Continued Co-Design with a First Nations Community: Refining the Prototype of a Tiered FASD Assessment. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph191811226
+### 99. Miller, Luke; Shanley, Dianne C.; Page, Marjad; Webster, Heidi; Liu, Wei; Reid, Natasha; Shelton, Doug; West, Karen; Marshall, Joan; Hawkins, Erinn (2022). Preventing Drift through Continued Co-Design with a First Nations Community: Refining the Prototype of a Tiered FASD Assessment. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph191811226
 
 **Study design:** Qualitative narrative component of mixed-methods co-design workshop; Single-group pre-post workshop evaluation.
 
@@ -1577,7 +1768,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Second Yapatjarrathati community workshop: The workshop used assessment demonstrations, hands-on practice and scoring of hypothetical cases.
 
-### 89. Yeon Kim; Suk Lee; Changsun Ahn (2021). Project-based learning in a graduate course on home appliance engineering. *International Journal of Electrical Engineering & Education*. https://doi.org/10.1177/00207209211013445
+### 100. Yeon Kim; Suk Lee; Changsun Ahn (2021). Project-based learning in a graduate course on home appliance engineering. *International Journal of Electrical Engineering & Education*. https://doi.org/10.1177/00207209211013445
 
 - PDF bibliographic note: Published online-first article; issue and final publication year not established from this PDF
 
@@ -1595,7 +1786,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report — whole study: Not reproduced because of quotation or overlap with source text.
 
-### 90. Judith Nicogossian; Stéphane Héas; Claire Thénié; Margaux Noel; Laurent Misery; Sebastien Barbarot; Fabienne Martin Juchat (2024). Questions a patient with moderate to severe atopic dermatitis would like to be asked: Data from a qualitative study conducted by anthropologists. *JEADV Clinical Practice*. https://doi.org/10.1002/jvc2.423
+### 101. Judith Nicogossian; Stéphane Héas; Claire Thénié; Margaux Noel; Laurent Misery; Sebastien Barbarot; Fabienne Martin Juchat (2024). Questions a patient with moderate to severe atopic dermatitis would like to be asked: Data from a qualitative study conducted by anthropologists. *JEADV Clinical Practice*. https://doi.org/10.1002/jvc2.423
 
 **Study design:** Exploratory qualitative group study.
 
@@ -1611,7 +1802,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Patient group discussions: Anthropologists facilitated patient expression during group interviews.
 
-### 91. Danielle DuPlessis; Emily Lam; Fanny Hotze; Ajmal Khan; Hiba Al-Hakeem; Stephanie McFarland; Andrea Hickling; Michael Hutchison; F. Virginia Wright; Nick Reed; Elaine Biddiss; Shannon E. Scratch (2022). R2Play development: Fostering user-driven technology that supports return-to-play decision-making following pediatric concussion. *Frontiers in Rehabilitation Sciences*. https://doi.org/10.3389/fresc.2022.1051579
+### 102. Danielle DuPlessis; Emily Lam; Fanny Hotze; Ajmal Khan; Hiba Al-Hakeem; Stephanie McFarland; Andrea Hickling; Michael Hutchison; F. Virginia Wright; Nick Reed; Elaine Biddiss; Shannon E. Scratch (2022). R2Play development: Fostering user-driven technology that supports return-to-play decision-making following pediatric concussion. *Frontiers in Rehabilitation Sciences*. https://doi.org/10.3389/fresc.2022.1051579
 
 **Study design:** First-person account of initial design decisions within a multi-method development study (candidate stage: approval was not covered by the earlier review record).
 
@@ -1627,7 +1818,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Team knowledge sharing: Clinical and engineering partners shared knowledge and demonstrated practices or technologies.
 
-### 92. Agustin, Abang Edwin Syarif; Widyanto, David (2026). Reframing Design Practice: Ethical Design as a Practice of Inclusion and Empowerment in Marginalized Communities. *Jurnal Desain Indonesia*. https://doi.org/10.52265/jdi.v8i2.821
+### 103. Agustin, Abang Edwin Syarif; Widyanto, David (2026). Reframing Design Practice: Ethical Design as a Practice of Inclusion and Empowerment in Marginalized Communities. *Jurnal Desain Indonesia*. https://doi.org/10.52265/jdi.v8i2.821
 
 **Study design:** Qualitative participatory design case study.
 
@@ -1645,7 +1836,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Bintaro community school design study: Design facilitators worked with students to develop furniture sketches.
 
-### 93. Maissa Khatib; Rushabh Shah; Ehiremen Azugbene; Matthew Paul Buman (2026). Rethinking participation: design studios for health as a scalable co-design framework for health equity. *Frontiers in Public Health*. https://doi.org/10.3389/fpubh.2025.1681798
+### 104. Maissa Khatib; Rushabh Shah; Ehiremen Azugbene; Matthew Paul Buman (2026). Rethinking participation: design studios for health as a scalable co-design framework for health equity. *Frontiers in Public Health*. https://doi.org/10.3389/fpubh.2025.1681798
 
 - Synthesis scope: 6 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -1665,9 +1856,23 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Design Studios for Health sessions: Each session was facilitated through three core roles.
 
-### 94. Hoda, Rashina; Noble, James; Marshall, Stuart (2013). Self-Organizing Roles on Agile Software Development Teams. *IEEE Transactions on Software Engineering*. https://doi.org/10.1109/tse.2012.30
+### 105. Josep Petchamé; Dubravka Novkovic; Paul Fox; Lisa Kinnear; Ricardo Torres-Kompen (2026). SDG-Driven Entrepreneurship Through Technology Solutions in Higher Education Enhanced by Problem-Based Learning: An Active Learning Approach in a Smart Classroom Environment. *Sustainability*. https://doi.org/10.3390/su18041849
 
-- Synthesis scope: 6 descriptions are retained and 2 descriptions are excluded under the component assessment rule.
+**Study design:** Qualitative post-activity open-ended BLA survey.
+
+**Setting:**
+
+- Report — First-year project-based learning activity and its anonymous respondent sample: First-year technology-related degree activity at La Salle, Ramon Llull University, during the 2024–2025 academic year.
+
+**Participants:**
+
+- Report — First-year project-based learning activity and its anonymous respondent sample: The activity involved 71 student teams; 84 responses to the later survey were valid. The authors noted that anonymous responses could not be linked to teams.
+
+**Support:**
+
+- Report — First-year project-based learning activity and its anonymous respondent sample: The activity included instructors acting as guides or mentors, with structured class sessions and peer assessment.
+
+### 106. Hoda, Rashina; Noble, James; Marshall, Stuart (2013). Self-Organizing Roles on Agile Software Development Teams. *IEEE Transactions on Software Engineering*. https://doi.org/10.1109/tse.2012.30
 
 **Study design:** Classic grounded theory qualitative study.
 
@@ -1685,7 +1890,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Observed New Zealand team meeting: A team member who had contacted the customer provided requirements and clarified doubts.
 
-### 95. Gomes, Jorge; de Weerd-Nederhof, Petra C.; Pearson, Alan; Fisscher, Olaf A.M. (2001). Senior management support in the new product development process. *Creativity and Innovation Management*. https://doi.org/10.1111/1467-8691.00226
+### 107. Gomes, Jorge; de Weerd-Nederhof, Petra C.; Pearson, Alan; Fisscher, Olaf A.M. (2001). Senior management support in the new product development process. *Creativity and Innovation Management*. https://doi.org/10.1111/1467-8691.00226
 
 - Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
 
@@ -1705,9 +1910,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Chemicals manufacturer customer visits: Senior management promoted joint customer visits by technical and commercial staff.
 
-### 96. Giuseppe Ng; Rey Vincenzo Cruz (2020). Student and Faculty Adviser Insights in an Agile Methodology Integrated Filipino Company-Sponsored I.T. Capstone Program. *International Journal of Hybrid Information Technology*. https://doi.org/10.21742/ijhit.2020.13.2.03
-
-- Synthesis scope: 4 descriptions are retained and 4 descriptions are excluded under the component assessment rule.
+### 108. Giuseppe Ng; Rey Vincenzo Cruz (2020). Student and Faculty Adviser Insights in an Agile Methodology Integrated Filipino Company-Sponsored I.T. Capstone Program. *International Journal of Hybrid Information Technology*. https://doi.org/10.21742/ijhit.2020.13.2.03
 
 **Study design:** Qualitative content analysis of capstone feedback.
 
@@ -1725,7 +1928,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Student group affected by illness: A faculty adviser helped the group assess and plan around illness during weekly scrums.
 
-### 97. Nuala McLaughlin-Borlace; Stephanie Craig; Tara Anderson; Nuala Flood; Laura Steele; Tracy Levett-Jones; Fadwa Alhalaiqa; Dalal Hammoudi Halat; Norfadzilah Ahmad; Jesus Sánchez-Martín; Charlotte McArdle; Naomi Tutticci; Sara Lynch; Rose Gallagher; Gary Mitchell (2026). Student participation in accelerated experience-based co-design for healthcare decarbonisation education: a focused ethnographic study. *BMC Medical Education*. https://doi.org/10.1186/s12909-026-10015-1
+### 109. Nuala McLaughlin-Borlace; Stephanie Craig; Tara Anderson; Nuala Flood; Laura Steele; Tracy Levett-Jones; Fadwa Alhalaiqa; Dalal Hammoudi Halat; Norfadzilah Ahmad; Jesus Sánchez-Martín; Charlotte McArdle; Naomi Tutticci; Sara Lynch; Rose Gallagher; Gary Mitchell (2026). Student participation in accelerated experience-based co-design for healthcare decarbonisation education: a focused ethnographic study. *BMC Medical Education*. https://doi.org/10.1186/s12909-026-10015-1
 
 **Study design:** Qualitative focused ethnographic study.
 
@@ -1743,7 +1946,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Healthcare decarbonisation e-resource workshops: Facilitators synthesised ideas into an e-resource design.
 
-### 98. Higgins, Erin; Oliver, Zaria; Hamidi, Foad (2025). Supporting Campus Activism through Creating DIY-AT in a Social Justice Aligned Makerspace. *ACM Transactions on Accessible Computing*. https://doi.org/10.1145/3715965
+### 110. Higgins, Erin; Oliver, Zaria; Hamidi, Foad (2025). Supporting Campus Activism through Creating DIY-AT in a Social Justice Aligned Makerspace. *ACM Transactions on Accessible Computing*. https://doi.org/10.1145/3715965
 
 **Study design:** Qualitative case series with inductive thematic analysis.
 
@@ -1761,7 +1964,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — P3 turn-signal extender project: P3 received three basic CAD sessions and research-team guidance.
 
-### 99. Aino Ahtinen; Kirsikka Kaipainen; Salla Jarske; Kaisa Väänänen (2023). Supporting Remote Social Robot Design Collaboration with Online Canvases: Lessons Learned from Facilitators’ and Participants’ Experiences. *International Journal of Social Robotics*. https://doi.org/10.1007/s12369-023-00966-6
+### 111. Aino Ahtinen; Kirsikka Kaipainen; Salla Jarske; Kaisa Väänänen (2023). Supporting Remote Social Robot Design Collaboration with Online Canvases: Lessons Learned from Facilitators’ and Participants’ Experiences. *International Journal of Social Robotics*. https://doi.org/10.1007/s12369-023-00966-6
 
 - Synthesis scope: 2 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -1781,7 +1984,25 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Tampere social robotics course: The facilitator followed group work on canvases and supplied written feedback, questions and comments.
 
-### 100. Trischler, Jakob; Kristensson, Per; Scott, Don (2018). Team diversity and its management in a co-design team. *Journal of service management*. https://doi.org/10.1108/josm-10-2016-0283
+### 112. Steel, Jill; Williams, Joanne M.; McGeown, Sarah (2022). Teacher-researcher collaboration in animal-assisted education: Co-designing a reading to dogs intervention. *Educational Research*. https://doi.org/10.1080/00131881.2021.2016061
+
+**Study design:** Qualitative evaluation of a teacher researcher co-design framework.
+
+**Setting:**
+
+- Report — Teacher–researcher co-design: The study co-designed a reading-to-dogs intervention for primary-aged children through collaboration between a researcher and teachers from different school contexts. Note: The reported setting is the intervention co-design process, not implementation across all primary schools.
+- Case — Reading-to-dogs co-design: The group co-designed a reading-to-dogs intervention for primary school children.
+
+**Participants:**
+
+- Report — Teachers and researcher in co-design: Three teachers from different school contexts and one researcher collaborated to co-design the intervention. Note: The count concerns the co-design collaborators; it is not a count of children who might later receive the intervention.
+- Case — Reading-to-dogs co-design: One researcher and three teachers co-designed the intervention.
+
+**Support:**
+
+- Case — Reading-to-dogs co-design: The teachers received a research and policy brief.
+
+### 113. Trischler, Jakob; Kristensson, Per; Scott, Don (2018). Team diversity and its management in a co-design team. *Journal of service management*. https://doi.org/10.1108/josm-10-2016-0283
 
 - Synthesis scope: 2 descriptions are retained and 8 descriptions are excluded under the component assessment rule. A further 4 accounts were ineligible for extraction because the report did not connect a support practice and outcome at the level of the account.
 
@@ -1801,7 +2022,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Library 1 design experiments: The principal researcher introduced each design stage and allocated design tools and equipment.
 
-### 101. Boyle, Bryan; Arnedillo-Sanchez, Inmaculada (2022). The Inclusion of Children on the Autism Spectrum in the Design of Learning Technologies: A Small-Scale Exploration of Adults’ Perspectives. *Frontiers in Education*. https://doi.org/10.3389/feduc.2022.867964
+### 114. Boyle, Bryan; Arnedillo-Sanchez, Inmaculada (2022). The Inclusion of Children on the Autism Spectrum in the Design of Learning Technologies: A Small-Scale Exploration of Adults’ Perspectives. *Frontiers in Education*. https://doi.org/10.3389/feduc.2022.867964
 
 **Study design:** qualitative exploratory study with grounded-theory-informed sampling and thematic analysis.
 
@@ -1819,9 +2040,9 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Participatory literacy app design project: Adults supported the children to create visual and audio artefacts during the second workshop.
 
-### 102. Kirwin B Matthews; Maureen C Tanner (2022). THE INFLUENCE OF NATIONAL CULTURE DIMENSIONS ON AGILE PRACTICES: THE CASE OF SOUTH AFRICAN SOFTWARE DEVELOPMENT TEAMS. *IADIS INTERNATIONAL JOURNAL ON COMPUTER SCIENCE AND INFORMATION SYSTEMS*. https://doi.org/10.33965/ijcsis_2022170206
+### 115. Kirwin B Matthews; Maureen C Tanner (2022). THE INFLUENCE OF NATIONAL CULTURE DIMENSIONS ON AGILE PRACTICES: THE CASE OF SOUTH AFRICAN SOFTWARE DEVELOPMENT TEAMS. *IADIS INTERNATIONAL JOURNAL ON COMPUTER SCIENCE AND INFORMATION SYSTEMS*. https://doi.org/10.33965/ijcsis_2022170206
 
-- Synthesis scope: 4 descriptions are retained and 3 descriptions are excluded under the component assessment rule.
+- Synthesis scope: 6 descriptions are retained and 1 description is excluded under the component assessment rule.
 
 **Study design:** Qualitative interpretive practitioner interviews.
 
@@ -1837,7 +2058,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Account of interviewee P26: P26 described using planning poker to obtain different perspectives and reach agreement on a sprint commitment.
 
-### 103. Nadia Rene Odlum; Morwenna Collett (2022). The Right to Play: Snakes and Ladders. *The Journal of Public Space*. https://doi.org/10.32891/jps.v7i2.1501
+### 116. Nadia Rene Odlum; Morwenna Collett (2022). The Right to Play: Snakes and Ladders. *The Journal of Public Space*. https://doi.org/10.32891/jps.v7i2.1501
 
 **Study design:** Qualitative descriptive case narrative.
 
@@ -1855,7 +2076,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Snakes and Ladders mural: Art mentor Rosell Flatley supported Digby Webster in the studio and on site.
 
-### 104. Vivek Rao; George W. Moore; Osita Anders Udekwu; Björn Hartmann (2020). Tracing stories across the design process: a study of engineering students’ engagement with storytelling in an undergraduate human-centered design course. *International journal of engineering education*. [DOI not recorded]
+### 117. Vivek Rao; George W. Moore; Osita Anders Udekwu; Björn Hartmann (2020). Tracing stories across the design process: a study of engineering students’ engagement with storytelling in an undergraduate human-centered design course. *International journal of engineering education*. [DOI not recorded]
 
 **Study design:** Single group pre post comparison of team prototype story scores (candidate stage: approval was not covered by the earlier review record).
 
@@ -1871,7 +2092,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Case — Prototype assignment prompt: The assignment required students to represent the experience created by their solution.
 
-### 105. Mark Goodhew; Sonia Matiuk; Carmen Axisa; Chris Gough; Jo River (2025). Transforming Alcohol and Other Drug Education Through Co‐Design. *International Journal of Mental Health Nursing*. https://doi.org/10.1111/inm.70009
+### 118. Mark Goodhew; Sonia Matiuk; Carmen Axisa; Chris Gough; Jo River (2025). Transforming Alcohol and Other Drug Education Through Co‐Design. *International Journal of Mental Health Nursing*. https://doi.org/10.1111/inm.70009
 
 **Study design:** qualitative descriptive interview study.
 
@@ -1887,7 +2108,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: An experienced co-design facilitator facilitated the co-design meetings.
 
-### 106. Jasneet Parmar; Tanya L’Heureux; Richard Lewanczuk; Jonathan Lee; Lesley Charles; Laurel Sproule; Isabel Henderson; Esha Ray Chaudhuri; Jim Berry; Kimberly Shapkin; Linda Powell; David Nicholas; Glenda Tarnowski; Myles Leslie; Michelle Lobchuk; Joanne Kaattari; Ambere Porter; Vivian Ewa; Linda Podlosky; Jacqueline Pei; Sarah Mosaico; Jamie Penner; Shannon Saunders; Sharon Anderson (2025). Transforming Care Through Co-Design: Developing Inclusive Caregiver-Centered Education in Healthcare. *Healthcare*. https://doi.org/10.3390/healthcare13030254
+### 119. Jasneet Parmar; Tanya L’Heureux; Richard Lewanczuk; Jonathan Lee; Lesley Charles; Laurel Sproule; Isabel Henderson; Esha Ray Chaudhuri; Jim Berry; Kimberly Shapkin; Linda Powell; David Nicholas; Glenda Tarnowski; Myles Leslie; Michelle Lobchuk; Joanne Kaattari; Ambere Porter; Vivian Ewa; Linda Podlosky; Jacqueline Pei; Sarah Mosaico; Jamie Penner; Shannon Saunders; Sharon Anderson (2025). Transforming Care Through Co-Design: Developing Inclusive Caregiver-Centered Education in Healthcare. *Healthcare*. https://doi.org/10.3390/healthcare13030254
 
 **Study design:** Qualitative focus group study.
 
@@ -1903,7 +2124,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 - Report: A research team of five convened and facilitated the co-design group.
 
-### 107. Shen, Luyao; Zhang, Zhongyue; Wei, Qianjie; Lik-Hang, Lee; Hui, Pan; Fan, Mingming (2026). Understanding and Designing Technology to Support Mentoring Functions in Chinese Design Teams. *International Journal of Human-Computer Interaction*. https://doi.org/10.1080/10447318.2026.2651347
+### 120. Shen, Luyao; Zhang, Zhongyue; Wei, Qianjie; Lik-Hang, Lee; Hui, Pan; Fan, Mingming (2026). Understanding and Designing Technology to Support Mentoring Functions in Chinese Design Teams. *International Journal of Human-Computer Interaction*. https://doi.org/10.1080/10447318.2026.2651347
 
 **Study design:** qualitative interview study.
 
@@ -1921,7 +2142,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 Analysis scope, separate from JBI appraisal: One account concerning a mentee's low-cost assignments did not qualify for extraction because the support function of the assignments could not be established. Other descriptions from this report remain in the synthesis.
 
-### 108. Binkhorst, F.; Handelzalts, A.; Poortman, C.L.; Van Joolingen, W.R. (2015). Understanding teacher design teams – A mixed methods approach to developing a descriptive framework. *Teaching and Teacher Education*. https://doi.org/10.1016/j.tate.2015.07.006
+### 121. Binkhorst, F.; Handelzalts, A.; Poortman, C.L.; Van Joolingen, W.R. (2015). Understanding teacher design teams – A mixed methods approach to developing a descriptive framework. *Teaching and Teacher Education*. https://doi.org/10.1016/j.tate.2015.07.006
 
 **Study design:** Cross-sectional questionnaire within explanatory sequential mixed methods study; Qualitative interview component of explanatory sequential mixed-methods study.
 
@@ -1939,7 +2160,7 @@ Analysis scope, separate from JBI appraisal: One account concerning a mentee's l
 
 - Case — Teacher design team A: The team coach coordinated joint definition of a shared goal.
 
-### 109. Sandholdt, Catharina Thiel; Srivarathan, Abirami; Kristiansen, Maria; Malling, Gritt Marie Hviid; Olesen, Kathrine Vingum Møller; Jeppesen, Mette; Lund, Rikke (2022). Undertaking graphic facilitation to enable participation in health promotion interventions in disadvantaged neighbourhoods in Denmark. *Health Promotion International*. https://doi.org/10.1093/heapro/daac034
+### 122. Sandholdt, Catharina Thiel; Srivarathan, Abirami; Kristiansen, Maria; Malling, Gritt Marie Hviid; Olesen, Kathrine Vingum Møller; Jeppesen, Mette; Lund, Rikke (2022). Undertaking graphic facilitation to enable participation in health promotion interventions in disadvantaged neighbourhoods in Denmark. *Health Promotion International*. https://doi.org/10.1093/heapro/daac034
 
 **Study design:** Qualitative ethnographic participatory intervention case.
 
@@ -1957,7 +2178,7 @@ Analysis scope, separate from JBI appraisal: One account concerning a mentee's l
 
 - Case — Neighbourhood health promotion workshop: The graphic facilitator created a visual record of residents’ ideas.
 
-### 110. Jacqueline Rojo; Ajesh George; Yenna Salamonson; Leanne Hunt; Lucie M. Ramjan (2023). Using Codesign to Develop a Novel Oral Healthcare Educational Intervention for Undergraduate Nursing Students. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph20064919
+### 123. Jacqueline Rojo; Ajesh George; Yenna Salamonson; Leanne Hunt; Lucie M. Ramjan (2023). Using Codesign to Develop a Novel Oral Healthcare Educational Intervention for Undergraduate Nursing Students. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph20064919
 
 **Study design:** Qualitative co-design process evaluation.
 
@@ -1975,7 +2196,7 @@ Analysis scope, separate from JBI appraisal: One account concerning a mentee's l
 
 - Case — Oral health education co-design workshops: A research assistant facilitated one group and the researcher facilitated the other.
 
-### 111. Laura Sheard; Claire Marsh; Thomas Mills; Rosemary Peacock; Joseph Langley; Rebecca Partridge; Ian Gwilt; Rebecca Lawton (2019). Using patient experience data to develop a patient experience toolkit to improve hospital care: a mixed-methods study. *Health Services and Delivery Research*. https://doi.org/10.3310/hsdr07360
+### 124. Laura Sheard; Claire Marsh; Thomas Mills; Rosemary Peacock; Joseph Langley; Rebecca Partridge; Ian Gwilt; Rebecca Lawton (2019). Using patient experience data to develop a patient experience toolkit to improve hospital care: a mixed-methods study. *Health Services and Delivery Research*. https://doi.org/10.3310/hsdr07360
 
 - Synthesis scope: 4 descriptions are retained and 2 descriptions are excluded under the component assessment rule.
 
@@ -1995,7 +2216,7 @@ Analysis scope, separate from JBI appraisal: One account concerning a mentee's l
 
 - Case — Emergency department A(i): A quality improvement specialist created a leaflet and took it through approval for the team.
 
-### 112. Juliane Jarke; Ulrike Gerhard (2018). Using Probes for Sharing (Tacit) Knowing in Participatory Design: Facilitating Perspective Making and Perspective Taking. *i-com*. https://doi.org/10.1515/icom-2018-0014
+### 125. Juliane Jarke; Ulrike Gerhard (2018). Using Probes for Sharing (Tacit) Knowing in Participatory Design: Facilitating Perspective Making and Perspective Taking. *i-com*. https://doi.org/10.1515/icom-2018-0014
 
 **Study design:** qualitative participatory case study.
 
@@ -2013,7 +2234,7 @@ Analysis scope, separate from JBI appraisal: One account concerning a mentee's l
 
 - Case — German district 1 neighbourhood guide: Researchers provided participants with a district map as a probe.
 
-### 113. Thiago Andrade; Renata Araujo; Sean Siqueira (2022). What can move non-IS developers towards open and collaborative development initiatives?. *iSys - Brazilian Journal of Information Systems*. https://doi.org/10.5753/isys.2022.2152
+### 126. Thiago Andrade; Renata Araujo; Sean Siqueira (2022). What can move non-IS developers towards open and collaborative development initiatives?. *iSys - Brazilian Journal of Information Systems*. https://doi.org/10.5753/isys.2022.2152
 
 **Study design:** Qualitative interpretive interview study.
 
@@ -2029,7 +2250,7 @@ Analysis scope, separate from JBI appraisal: One account concerning a mentee's l
 
 - Case — Hackathon mentoring: A mentor gave prototyping tips and suggested the Ionic Creator tool.
 
-### 114. Maricel Krügel; Charmaine van der Merwe; Hanelie Adendorff (2025). What Does it Take to Become a Team? Group Work in a Final Year Food Science Capstone Module. *Journal of Food Science*. https://doi.org/10.1111/1750-3841.70688
+### 127. Maricel Krügel; Charmaine van der Merwe; Hanelie Adendorff (2025). What Does it Take to Become a Team? Group Work in a Final Year Food Science Capstone Module. *Journal of Food Science*. https://doi.org/10.1111/1750-3841.70688
 
 - Synthesis scope: 3 descriptions are retained and 1 description is excluded under the component assessment rule.
 
@@ -2049,7 +2270,7 @@ Analysis scope, separate from JBI appraisal: One account concerning a mentee's l
 
 - Case — One group in the food science capstone project: A facilitator helped the group identify and address its problems.
 
-### 115. Julie Bosak; Mari‐Lynn Drainoni; Cheri Bryer; Daisy Goodman; Lisa Messersmith; Eugene Declercq (2023). ‘It opened my eyes, my ears, and my heart’: Codesigning a substance use disorder treatment programme. *Health Expectations*. https://doi.org/10.1111/hex.13908
+### 128. Julie Bosak; Mari‐Lynn Drainoni; Cheri Bryer; Daisy Goodman; Lisa Messersmith; Eugene Declercq (2023). ‘It opened my eyes, my ears, and my heart’: Codesigning a substance use disorder treatment programme. *Health Expectations*. https://doi.org/10.1111/hex.13908
 
 **Study design:** Qualitative process evaluation.
 
@@ -2067,7 +2288,7 @@ Analysis scope, separate from JBI appraisal: One account concerning a mentee's l
 
 - Case — Families Flourish Northeast programme co-design: The launch event shared interview quotes describing provider and lived-experience perspectives.
 
-### 116. A. Dominello; S. Lu; A. De Los Santos; M. Murphy; R. Clay‐Williams; C. Cheek (2026). “ There Was a Light Bulb Moment ”: Using Persona Dyads to Empathise, Explore and Develop Person‐Centred Solutions in Mental Health Service Co‐Design. *Health Expectations*. https://doi.org/10.1111/hex.70797
+### 129. A. Dominello; S. Lu; A. De Los Santos; M. Murphy; R. Clay‐Williams; C. Cheek (2026). “ There Was a Light Bulb Moment ”: Using Persona Dyads to Empathise, Explore and Develop Person‐Centred Solutions in Mental Health Service Co‐Design. *Health Expectations*. https://doi.org/10.1111/hex.70797
 
 **Study design:** Qualitative deductive content analysis of two co-design workshops within mixed-method evaluation.
 
@@ -2085,7 +2306,7 @@ Analysis scope, separate from JBI appraisal: One account concerning a mentee's l
 
 - Case — Mental health co-design workshop 1: A facilitator introduced the clinical scenario and persona pair.
 
-### 117. Leshell Hatley; Maha Al-Freih; Brenda Bannan (2018). “I’m Just Guiding You”: An Exploration of Software Design Mentorship within a Software Engineering Firm. *Journal of Software Engineering and Applications*. https://doi.org/10.4236/jsea.2018.116019
+### 130. Leshell Hatley; Maha Al-Freih; Brenda Bannan (2018). “I’m Just Guiding You”: An Exploration of Software Design Mentorship within a Software Engineering Firm. *Journal of Software Engineering and Applications*. https://doi.org/10.4236/jsea.2018.116019
 
 **Study design:** qualitative interpretivist case study.
 
@@ -2103,7 +2324,7 @@ Analysis scope, separate from JBI appraisal: One account concerning a mentee's l
 
 - Case — Code Theory software design meeting: The expert used questions to prompt further thought from the novice.
 
-### 118. Ishbel Orla Whitehead; Mark Adley; Alexandra Thompson; Elizabeth Westhead; Marina Politis; Philip Mordue; Amy O'Donnell; Barbara Hanratty (2026). “We Don't Normally Go Down This Avenue; This Is Normally Taboo”: Using Co‐Design to Develop a Training Intervention for Spiritual Health in Primary Care. *Health Expectations*. https://doi.org/10.1111/hex.70737
+### 131. Ishbel Orla Whitehead; Mark Adley; Alexandra Thompson; Elizabeth Westhead; Marina Politis; Philip Mordue; Amy O'Donnell; Barbara Hanratty (2026). “We Don't Normally Go Down This Avenue; This Is Normally Taboo”: Using Co‐Design to Develop a Training Intervention for Spiritual Health in Primary Care. *Health Expectations*. https://doi.org/10.1111/hex.70737
 
 - Synthesis scope: 1 description is retained and 1 description is excluded under the component assessment rule.
 
