@@ -4,7 +4,7 @@ Part-specific status notes describe appraisal limitations. A part marked “not 
 
 The authors' original contributions are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); any third-party material remains subject to its own rights.
 
-The synthesis includes descriptions that met the six-condition review criteria. A report with an eligible component could contribute only those descriptions whose support and outcomes were attributable to eligible components. Descriptions involving an ineligible or unresolved component, or lacking a complete match to eligible components, were excluded. We also excluded accounts when the original text did not connect the reported outcome to an identifiable support practice at the level of the account. Characteristics describe each report or case and can extend beyond the findings used in the synthesis. The review lead reported human review of the eligibility decisions from the component checks on 22 and 24 November 2026. The synthesis also incorporates later reassessments based on selected JBI items. The appraisal file gives the scope of the recorded judgments.
+The synthesis includes descriptions that met the six-condition review criteria. A report with an eligible component could contribute only those descriptions whose support and outcomes were attributable to eligible components. Descriptions involving an ineligible or unresolved component, or lacking a complete match to eligible components, were excluded. Extraction required the original article to connect an identifiable support practice to an outcome for the team or member in that account. Characteristics describe each report or case and can extend beyond the findings used in the synthesis. The review lead reported human review of the eligibility decisions from the component checks on 22 and 24 November 2026. The synthesis also incorporates later reassessments based on selected JBI items. The appraisal file gives the scope of the recorded judgments.
 
 Report and case scopes are distinguished. A missing characteristic means it was not extracted; it does not establish that it was not reported. Some text is withheld where it overlaps source passages.
 
@@ -688,7 +688,7 @@ At candidate preparation, the earlier review record did not establish author app
 
 ### 70. Peter Scalia; Farhan Ahmad; Danielle Schubbe; Rachel Forcino; Marie-Anne Durand; Paul James Barr; Glyn Elwyn (2021). Integrating Option Grid Patient Decision Aids in the Epic Electronic Health Record: Case Study at 5 Health Systems. *Journal of Medical Internet Research*. https://doi.org/10.2196/22766
 
-Synthesis scope: 2 descriptions are retained; 2 descriptions are excluded under the component assessment rule. A further 1 account was excluded because the report did not connect a support practice and outcome at the level of that account.
+Synthesis scope: 2 descriptions are retained; 2 descriptions are excluded under the component assessment rule. A further 1 account was ineligible for extraction because the report did not connect a support practice and outcome at the level of the account.
 
 **Full checklist:** Q.
 
@@ -1059,7 +1059,7 @@ Synthesis scope: 2 descriptions are retained; 1 description is excluded under th
 
 ### 100. Trischler, Jakob; Kristensson, Per; Scott, Don (2018). Team diversity and its management in a co-design team. *Journal of service management*. https://doi.org/10.1108/josm-10-2016-0283
 
-Synthesis scope: 2 descriptions are retained; 8 descriptions are excluded under the component assessment rule. A further 4 accounts were excluded because the report did not connect a support practice and outcome at the level of that account.
+Synthesis scope: 2 descriptions are retained; 8 descriptions are excluded under the component assessment rule. A further 4 accounts were ineligible for extraction because the report did not connect a support practice and outcome at the level of the account.
 
 **Full checklist:** Q. Design recorded for the assessment: qualitative component of mixed method field experiments.
 
@@ -1132,7 +1132,7 @@ At candidate preparation, the earlier review record did not establish author app
 
 **Study:** 1:U; 2:Y; 3:Y; 4:Y; 5:U; 6:Y; 7:U; 8:Y; 9:Y; 10:U.
 
-Analysis scope, separate from JBI appraisal: One description concerning a mentee's low-cost assignments was excluded because the support function of the assignments could not be established. Other descriptions from this report remain in the synthesis.
+Analysis scope, separate from JBI appraisal: One account concerning a mentee's low-cost assignments did not qualify for extraction because the support function of the assignments could not be established. Other descriptions from this report remain in the synthesis.
 
 ### 108. Binkhorst, F.; Handelzalts, A.; Poortman, C.L.; Van Joolingen, W.R. (2015). Understanding teacher design teams – A mixed methods approach to developing a descriptive framework. *Teaching and Teacher Education*. https://doi.org/10.1016/j.tate.2015.07.006
 
