@@ -2,7 +2,7 @@
 
 The authors' original contributions are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); any third-party material remains subject to its own rights.
 
-The synthesis includes descriptions that met the six-condition review criteria. A report with an eligible component could contribute only those descriptions whose support and outcomes were attributable to eligible components. Descriptions involving an ineligible or unresolved component, or lacking a complete match to eligible components, were excluded. Extraction required the original article to connect an identifiable support practice to an outcome for the team or member in that account. Characteristics describe each report or case and can extend beyond the findings used in the synthesis. The review lead reported human review of the eligibility decisions from the component checks on 22 and 24 November 2026. The synthesis also incorporates selected-item appraisals and subsequent source and coding checks by Codex for both retained and withheld descriptions. The appraisal file gives the scope of the recorded judgments.
+The reports listed here contributed at least one account whose support and outcomes were attributable to eligible study components. Extraction required the original article to connect an identifiable support practice to an outcome for the team or a member. For the analysis of individual practice–outcome links, an eligible component could also support a specific link in an account that did not qualify as a whole. The RQ3 Audit Supplement identifies those accounts and links. Characteristics describe each report or case and can extend beyond the findings used in the synthesis. The review lead reported human review of the eligibility decisions from the component checks on 22 and 24 November 2026. The synthesis also incorporates selected-item appraisals and subsequent source and coding checks by Codex for both retained and withheld descriptions. The appraisal file gives the scope of the recorded judgments.
 
 Report and case scopes are distinguished. A missing characteristic means it was not extracted; it does not establish that it was not reported. Some text is withheld where it overlaps source passages.
 
@@ -409,7 +409,7 @@ Report and case scopes are distinguished. A missing characteristic means it was 
 
 ### 23. Salihu, Yazidu Buba; Bass, Julian Michael; Iyawa, Gloria Ejehiohen (2026). An Empirical Process Model for Agile Practitioners Developing Healthcare Software. *IET Software*. https://doi.org/10.1049/sfw2/6862755
 
-- Synthesis scope: 4 descriptions are retained and 1 description is excluded under the component assessment rule.
+- Synthesis scope: 3 descriptions are retained and 1 description is excluded under the component assessment rule.
 
 **Study design:** Qualitative interviews and model evaluation across four phases.
 
